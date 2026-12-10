@@ -1,0 +1,17 @@
+label,group,all,dec
+Column order,Negative control,"(np.float64(0.025), np.float64(0.007575757575757576), np.float64(0.046296296296296294))",
+Row order,Negative control,"(np.float64(0.05), np.float64(0.016666666666666666), np.float64(0.09090909090909091))",
+Pure-noise feature,Negative control,"(np.float64(0.058333333333333334), np.float64(0.020833333333333332), np.float64(0.1))",
+Favourable outcome (TNRD),1,"(0.29, 0.162, 0.425)","(0.171, 0.03, 0.39)"
+SPD,2,"(0.275, 0.134, 0.436)","(0.129, 0.011, 0.444)"
+AOD,2,"(0.198, 0.107, 0.3)","(0.071, 0.0, 0.218)"
+"DI, four-fifths rule",2,"(0.278, 0.07, 0.539)","(0.143, 0.0, 0.467)"
+τ = 0.05,2,"(0.27, 0.125, 0.418)","(0.1, 0.019, 0.229)"
+τ = 0.20,2,"(0.265, 0.131, 0.444)","(0.176, 0.0, 0.435)"
+"Seed, RF/XGB/MLP",4,"(0.1, 0.041, 0.153)","(0.053, 0.003, 0.121)"
+"Seed, MLP only",4,"(0.16, 0.067, 0.245)",
+Intersectional groups,5,"(0.294, 0.094, 0.45)",
+"Synthetic test data, GaussianCopula",6,"(np.float64(0.175), np.float64(0.0625), np.float64(0.2613920454545453))",
+"Synthetic test data, TVAE",6,"(np.float64(0.25), np.float64(0.05), np.float64(0.45))",
+"Synthetic test data, CTGAN",6,"(np.float64(0.2125), np.float64(0.0625), np.float64(0.375))",
+Uniform test inputs,8,"(0.3, 0.1, 0.5)",

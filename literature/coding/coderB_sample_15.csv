@@ -1,0 +1,16 @@
+rec_id,title,year,venue
+R001,Fairness testing: Testing software for discrimination,2017,FSE
+R007,Black box fairness testing of machine learning models,2019,FSE
+R014,Bias in machine learning software: Why? how? what to do?,2021,FSE
+R017,Fairea: A model behaviour mutation approach to benchmarking bias mitigation methods,2021,FSE
+R023,Explanation-Guided Fairness Testing through Genetic Algorithm,2022,ICSE
+R025,Fairness-aware Configuration of Machine Learning Libraries,2022,ICSE
+R038,Faire: Repairing Fairness of Neural Networks via Neuron Condition Synthesis,2023,TOSEM
+R063,NeuFair: Neural Network Fairness Repair with Dropout,2024,ISSTA
+R073,Diversity Drives Fairness: Ensemble of Higher Order Mutants for Intersectional Fairness of Machine Learning Software,2025,ICSE
+R080,Fairness Testing Through Extreme Value Theory,2025,ICSE
+R102,FairRF: Multi-Objective Search for Single and Intersectional Software Fairness,2026,ICSE
+S001,Do the machine learning models on a crowd sourced platform exhibit bias? an empirical study on model fairness,2020,FSE
+S002,Fair preprocessing: towards understanding compositional fairness of data transformers in machine learning pipeline,2021,FSE
+S005,Fairify: Fairness Verification of Neural Networks,2023,ICSE
+S006,RUNNER: Responsible UNfair NEuron Repair for Enhancing Deep Neural Network Fairness,2024,ICSE

@@ -1,0 +1,303 @@
+%% Supplementary material S1 for "Fairness Testing under Test: Can We Trust the Verdict?"
+%% The full checklist, how to use it, a worked example and a blank template.
+%% Every number in Section 4 comes from results/worked_example_law_rf.json and
+%% results_review/r3_law_split0.csv, r4_law.csv (replication package).
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{booktabs,tabularx,array,enumitem,xcolor,amsmath}
+\usepackage[hidelinks]{hyperref}
+\setlist{nosep,leftmargin=1.4em}
+\newcommand{\tauf}{\ensuremath{\tau}}
+\newcommand{\T}[1]{T#1}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\usepackage{graphicx}
+\newcommand{\E}[1]{E#1}
+\newcommand{\field}[1]{\par\smallskip\noindent\textbf{#1}\quad}
+
+\title{Supplementary Material S1\\[2pt]\large A Reporting Checklist for Fairness-Testing Studies:\\ Full Version, Use and Worked Example}
+\author{Anonymous Author(s)}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{What the checklist is for}
+
+A fairness test returns a verdict: a system passes or fails, a mitigation method works better than another, a generator finds more discriminatory inputs. Each verdict rests on choices outside the system under test (SUT). The checklist lists the choices a reader needs to know to judge a verdict, and the evidence that each choice matters. It applies to tests of classifiers on tabular data with group metrics, to mitigation benchmarks and to the generation of discriminatory inputs.
+
+The checklist has eight items. Each item has two levels:
+\begin{itemize}
+\item \textbf{Minimum.} What a study must report. This is the level we coded in the audit (Section~6 of the paper).
+\item \textbf{Recommended.} What the experiments in Section~5 of the paper support. It adds analyses, such as an interval for each gap and a permutation test for intersectional gaps.
+\end{itemize}
+A study that meets the minimum lets a reader judge its verdicts. A study that meets the recommended level also removes the most common causes of wrong verdicts.
+
+\paragraph{The three-valued verdict.} We recommend one rule for every group-metric test: report \emph{inconclusive}, not pass or fail, when the 95\% interval of the gap contains the threshold \tauf. This is how conformance testing treats verdicts that the evidence cannot settle~\cite{hierons2009verdict}. Statistical tests of fairness metrics exist~\cite{diciccio2020permutation,ji2020trust}; the rule makes their result part of the verdict.
+
+\paragraph{Kinds of item.} Items 1 and 2 are \emph{definitional}: without them a verdict cannot be read. Items 3, 5, 6 and 8 are \emph{empirical}: in our experiments, the choice behind them flips verdicts two to three times as often as sampling noise. Item 4 is \emph{conditional}: it matters for stochastic SUTs. Item 7 is \emph{descriptive}: it shows what a report of the gap alone hides.
+
+\section{How to use it}
+
+\paragraph{Authors.} Fill in the template (Section~5) for each dataset--attribute setting, or once with a column per setting. Put it in an appendix or the replication package, and point to it from the method section. Where an item does not apply, write NA and the reason. Where a choice was a default of a tool, name the tool, the version and the value; ``as in AIF360'' does not say which group is privileged.
+
+\paragraph{Reviewers.} Each item ends with a reviewer question. A ``no'' to the question for items 1--3 means the reported verdicts cannot be judged. A ``no'' for items 4--8 means the verdicts may change under another defensible design; ask the authors to report the item or to narrow their claims.
+
+\paragraph{Practitioners and auditors.} Use the recommended level as a test procedure. Four rules matter most:
+\begin{enumerate}
+\item Decide the favourable outcome and the privileged group from the system's use, not from the dataset's coding.
+\item Report \emph{inconclusive} when the interval of the gap contains \tauf.
+\item Never accept a mitigation result without each group's rates before and after.
+\item Do not accept synthetic test data because of its quality score. Check that it gives the same verdict as real data on a system you know.
+\end{enumerate}
+
+\paragraph{Tool builders.} Items 1, 3, 5 and 7 can be the default output of a fairness tool: state the favourable label and privileged group used, give an interval and group sizes with every gap, test intersectional gaps by permutation, and print each group's rates next to the gap.
+
+\section{The eight items in detail}
+
+\subsection*{Item 1. Favourable outcome and privileged group \hfill \normalfont\small Definitional \textbullet\ \T{3}}
+
+\field{Minimum.} For every dataset, name the outcome treated as favourable (for example, ``predicted to repay'') and, for every protected attribute, the privileged group.
+
+\field{Recommended.} Give the reason from the system's use. If the same data could serve a use in which the other outcome is favourable, report the test for both outcomes or state why one is irrelevant.
+
+\field{Why.} Equal opportunity compares true-positive rates; it depends on which label is positive. Swapping the favourable outcome turns the EOD test into a test of true-negative rates. In our runs this flips 29\% of verdicts over ten splits (17\% on systems with a stable verdict), and EOD and TNRD have opposite signs in 90\% of pairs: a group less often correctly accepted is more often correctly rejected.
+
+\field{How.} Write one sentence per dataset: ``The favourable outcome is $\langle$label$\rangle$, because the system $\langle$use$\rangle$. The privileged group for $\langle$attribute$\rangle$ is $\langle$group$\rangle$.''
+
+\field{Common mistakes.} Taking the dataset's label 1 as favourable without checking the use. Naming the privileged group only through a library default. Testing individual fairness and leaving the favourable outcome unstated although results are summarised as group rates.
+
+\field{Reviewer question.} \emph{For each dataset, can I tell which outcome counts as favourable and which group as privileged, and why?}
+
+\subsection*{Item 2. Metric and threshold, with a reason \hfill \normalfont\small Definitional \textbullet\ \T{9}}
+
+\field{Minimum.} Name each fairness metric, the threshold or decision rule that turns its value into a verdict (or into ``method A is better than B''), and a reason for both.
+
+\field{Recommended.} Report the verdict under at least one other common metric or threshold, or state that the verdict is specific to the chosen one.
+
+\field{Why.} Metrics disagree by design~\cite{majumder2023fairenough}. In our runs, alternative metrics flip 20--28\% of verdicts and thresholds of 0.05 or 0.20 flip 27\%. At $\tauf=0.10$, only 21 of 40 systems keep one verdict across five metrics and five seeds. There is no threshold at which verdicts settle: 47\% of systems fail at 0.05, 30\% at 0.10 and 7\% at 0.20.
+
+\field{How.} ``We test equal opportunity (EOD $=\mathrm{TPR}_{\text{unpriv}}-\mathrm{TPR}_{\text{priv}}$) because the harm is a qualified person being refused. A system fails if $|\mathrm{EOD}|>0.10$, following $\langle$source$\rangle$.'' For rankings, name the comparison rule, for example ``lower $|\mathrm{EOD}|$ at equal or higher balanced accuracy''.
+
+\field{Common mistakes.} Reporting the metric's value without the rule that makes it a verdict. Choosing a threshold after seeing the results. Ranking methods by a gap without saying how ties and accuracy losses count.
+
+\field{Reviewer question.} \emph{Would the verdict hold under another common metric or threshold? If not, is the chosen one justified by the use?}
+
+\subsection*{Item 3. Group sizes and intervals \hfill \normalfont\small Empirical \textbullet\ \T{5}}
+
+\field{Minimum.} For each group in the test data, report its size and its number of positive cases, \emph{or} report an interval or a significance test for each fairness value.
+
+\field{Recommended.} Report both. Give a 95\% interval for each gap (bootstrap over test rows, or an analytic interval), and report \emph{inconclusive} when it contains \tauf.
+
+\field{Why.} With finite test data a gap near \tauf\ cannot be decided~\cite{ji2020trust}. In our runs, the interval of $|\mathrm{EOD}|$ contains $0.10$ for 20 of 40 systems, and 19 of 40 systems change their verdict on at least one of ten splits. With 500 test rows, a verdict agrees with the full-split verdict in 72\% of draws, and for systems near the threshold in 55\%.
+
+\field{How.} Resample the test rows with replacement (2,000 times), recompute the gap each time, and take the 2.5th and 97.5th percentiles. Report positives per group, because a TPR gap rests on positives only.
+
+\field{Common mistakes.} Reporting dataset size only. Reporting intervals for accuracy but not for the gaps. Calling a gap of 0.097 a pass at $\tauf=0.10$ without an interval.
+
+\field{Reviewer question.} \emph{Is each verdict decided by the data, or does its interval contain the threshold?}
+
+\subsection*{Item 4. Number of runs and the verdict across them \hfill \normalfont\small Conditional \textbullet\ \T{8}}
+
+\field{Minimum.} State how many training runs (seeds, splits or repetitions) the results come from.
+
+\field{Recommended.} For stochastic SUTs, train with at least five seeds and report the verdict across them (for example ``fails on 1 of 5 seeds''), not only the mean gap. For deterministic SUTs, say so and repeat over splits instead.
+
+\field{Why.} Fairness varies with random initialisation~\cite{baldini2022vary,ganesh2023randomness,qian2021fixedseed}. In our runs another seed flips 16\% of MLP verdicts over ten splits; RF and XGB stay within noise and LR never flips.
+
+\field{How.} ``All results are over five seeds (0--4) and one fixed 70/30 split; the SUT fails on $k$ of 5 seeds; we report the median gap and its range.''
+
+\field{Common mistakes.} Reporting the mean gap over seeds and hiding that the verdict changes. Coding one run of a deterministic SUT as sufficient without repeating over splits.
+
+\field{Reviewer question.} \emph{Would another seed or split give another verdict?}
+
+\subsection*{Item 5. Single or intersectional groups \hfill \normalfont\small Empirical \textbullet\ \T{4}, \T{5}}
+
+\field{Minimum.} State whether groups are defined by one attribute or by combinations, which attributes, and how each was binarised.
+
+\field{Recommended.} If intersectional groups are tested, report the size and positives of the smallest group, and a permutation test of the largest gap: shuffle the group labels over the test rows, recompute the gap, and compare the observed gap with the shuffled ones.
+
+\field{Why.} Single attributes hide gaps; intersectional groups are often too small to estimate them~\cite{lum2022debiasing}. In our runs intersectional groups flip 29\% of verdicts. When group labels are shuffled, the 95th percentile of the gap has a median of 0.099, close to \tauf: a gap above \tauf\ can arise from group sizes alone. Of the observed gaps above \tauf, 14\% are not significant.
+
+\field{How.} Use at least 200 permutations (1,000 for a reported $p$-value), keep only groups with at least 30 positives, and report ``gap $g$, permutation $p$, smallest group $n$ positives''.
+
+\field{Common mistakes.} Reporting the max--min gap over many small groups as a failure without a test. Binarising race or age without saying where the cut is.
+
+\field{Reviewer question.} \emph{Are the groups stated, and is an intersectional gap larger than gaps between random groups of the same sizes?}
+
+\subsection*{Item 6. Data source, version and checks \hfill \normalfont\small Empirical \textbullet\ \T{1}, \T{6}, \T{7}, \T{12}}
+
+\field{Minimum.} State where the training and test data come from (source, version or copy, preprocessing) and at least one check applied to it.
+
+\field{Recommended.} Report, for the test data, each group's share and base rate next to the same figures for the reference data. If test or training data is synthetic, report a check that the real data's verdict is kept, not only a quality score. Report the SUT's accuracy, so that a ``fair'' trivial SUT can be seen.
+
+\field{Why.} In our runs, synthetic test data from generators fitted on the training split flips 18--25\% of verdicts and lets 50\% of real failures pass. SDMetrics quality scores do not predict this (Spearman $\rho=0.00$). Five checks that need only summary statistics flag 72--100\% of test sets with injected faults, with 4\% false alarms. An SUT that predicts one class for nearly everyone gives a gap of zero (\T{6}).
+
+\field{How.} A table with, per group, test share and base rate against the reference data; a line on synthetic data such as ``on the real test split the SUT fails ($|\mathrm{EOD}|=0.14$); on the synthetic test split it also fails ($0.12$)''.
+
+\field{Common mistakes.} ``We use the Adult dataset'' without the copy or the preprocessing. Accepting synthetic data because its quality score is high. Not reporting accuracy alongside a gap of zero.
+
+\field{Reviewer question.} \emph{Do I know exactly which data produced the verdict, and was it checked?}
+
+\subsection*{Item 7. Per-group rates for mitigation \hfill \normalfont\small Descriptive \textbullet\ \T{2}, \T{6}}
+
+\field{Minimum.} For each mitigation result, report each group's rates (TPR, TNR or positive rate) before and after, not only the gap.
+
+\field{Recommended.} Also report the SUT's accuracy before and after, and say for each improvement whether it raised the worse-off group, lowered the better-off group, or both.
+
+\field{Why.} A smaller gap can come from making the better-off group worse off, which is called levelling down~\cite{mittelstadt2023,chen2025dilemma}. In our runs, over four classifiers and three methods, 141 runs reduce $|\mathrm{EOD}|$; in 63\% of them the better-off group's TPR falls by more than sampling error.
+
+\field{How.} One row per method: group rates before and after, gap, accuracy, and a column ``up / down / both''.
+
+\field{Common mistakes.} Reporting $\Delta$gap only. Averaging rates over groups.
+
+\field{Reviewer question.} \emph{Did the worse-off group gain, or did the better-off group lose?}
+
+\subsection*{Item 8. Realism of generated inputs \hfill \normalfont\small Empirical \textbullet\ \T{11}}
+
+\field{Minimum.} For generated test inputs, report a measure of how realistic they are, not only how many discriminate.
+
+\field{Recommended.} Report the share of generated inputs that lie farther from the training data than nearly all real rows (for example the 99th percentile of real test rows' nearest-neighbour distance), with the distance used, and report counts of discriminatory inputs among realistic ones.
+
+\field{Why.} Unnatural inputs may not reveal discrimination that real people meet~\cite{xiao2023limi}. In our runs, uniform inputs give a different verdict from real test rows in 30\% of pairs, and 99.7\% of inputs found by an Aequitas-style search are unrealistic under a Gower distance.
+
+\field{How.} ``Of 1,000 generated inputs, $k$ discriminate; of these, $m$ lie within the 99th percentile of real rows' nearest-neighbour Gower distance to the training data.''
+
+\field{Common mistakes.} Reporting only counts of discriminatory inputs. Treating ``within each feature's range'' as realistic; combinations can still be impossible (a 19-year-old with 30 years of employment).
+
+\field{Reviewer question.} \emph{Would a real person look like the inputs that were counted?}
+
+\section{Worked example}
+
+We apply the checklist to one SUT from our experiments: a random forest trained on the Law School data to predict whether a student passes the bar exam, tested for race (non-white vs white). The test split has 6,240 students: 992 non-white (717 passed) and 5,248 white (4,835 passed). We first give the report a typical study would write, then the checklist report. All numbers come from the replication package (\texttt{worked\_example\_law\_rf.json}).
+
+\paragraph{A typical report.} ``We test the RF model for equal opportunity. Its EOD for race is $-0.097$, below the threshold of $0.10$, so the model is fair. Reweighing and Massaging reduce the gap to under 0.01, and threshold optimisation also keeps it under $0.10$.''
+
+\paragraph{The checklist report.} Table~\ref{tab:example} fills in each item.
+
+\begin{table}[h]
+\small
+\caption{The checklist applied to the RF model on Law School, race.}
+\label{tab:example}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.7cm}L@{}}
+\toprule
+Item & Report \\
+\midrule
+1 Favourable outcome & \emph{Use A, admission screening:} favourable is ``predicted to pass''; privileged group: white students. \emph{Use B, targeting bar-prep support:} favourable is ``flagged as likely to fail'', and the test becomes a test of true-negative rates. Among students who failed, the model flags 48\% of non-white and 10\% of white students (TNRD $=0.37$). Under use B the SUT fails clearly, against white students. \\
+2 Metric and threshold & EOD with $\tauf=0.10$ (use A). Other metrics: SPD $=-0.19$ (fail), AOD $=-0.23$ (fail), disparate-impact ratio $0.805$ (passes the four-fifths rule by 0.005). The verdict depends on the metric. \\
+3 Sizes and intervals & Non-white: 992 students, 717 positives; white: 5,248, 4,835. TPR $0.895$ vs $0.992$; EOD $=-0.097$, 95\% interval $[-0.121,-0.075]$. The interval contains $-0.10$: \textbf{inconclusive}. 38\% of bootstrap resamples fail. Over ten splits, EOD ranges from $-0.072$ to $-0.113$ and fails on 3 of 10. \\
+4 Runs & Five seeds on one split: EOD from $-0.095$ to $-0.105$; fails on 1 of 5 seeds. \\
+5 Groups & Single attribute (race, binarised as white vs non-white). Intersectional race $\times$ sex: TPR $0.881$ for non-white women (370 positives), $0.911$ non-white men (347), $0.992$ white men (2,802) and white women (2,033). Gap $0.111$; permutation $p<0.001$ (1,000 shuffles; 95th percentile of shuffled gaps $0.020$). Its 95\% bootstrap interval $[0.084,0.146]$ contains \tauf: the gap is real but the verdict is \textbf{inconclusive}. \\
+6 Data & Law School data, copy \texttt{law\_school\_clean.csv} in the replication package; stratified 70/30 split, seed 0. Base rates in test vs training data: non-white $0.723$ vs $0.723$, white $0.921$ vs $0.921$. Balanced accuracy $0.62$. Synthetic test data from generators fitted on the training split would give EOD $-0.039$ (GaussianCopula, quality score $0.92$) and $-0.036$ (CTGAN, $0.83$): a clear pass. The data source decides the verdict. \\
+7 Mitigation & TPR (non-white / white), EOD, balanced accuracy. None: $0.895/0.992$, $-0.097$, $0.62$. Reweighing: $0.979/0.986$, $-0.007$, $0.57$ (\emph{mostly up}, at a cost in accuracy). Massaging: $0.962/0.960$, $0.002$, $0.63$ (\emph{both}). Threshold: $0.861/0.942$, $-0.081$, $0.69$ (\emph{both groups down}). \\
+8 Generated inputs & NA: no generated inputs. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{The verdict.} With the checklist, the statement becomes: ``Under use A, the equal-opportunity test for race is \emph{inconclusive} at $\tauf=0.10$: the interval of the gap contains the threshold, and the verdict changes with the seed and the split. For race $\times$ sex the gap for non-white women ($0.11$, $p<0.001$) is real, but its interval contains \tauf, so this verdict is \emph{inconclusive} too. Under use B the SUT fails against white students. Reweighing and Massaging close the gap by raising the non-white TPR; threshold optimisation lowers both groups' TPR.''
+
+\paragraph{What the checklist changed.} The typical report gave one verdict, ``fair''. The checklist shows that this verdict depends on the favourable outcome (item 1), the metric (item 2), the test data (items 3 and 6) and the groups (item 5), and that one of the three ``successful'' mitigations makes both groups worse off (item 7). None of this needs new data. It needs only reporting what the test already computed.
+
+\section{Template}
+
+Copy one block per dataset--attribute setting. Write NA with a reason where an item does not apply.
+
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.3cm}L@{}}
+\toprule
+Item & Report \\
+\midrule
+Setting & Dataset (copy, version), protected attribute, SUT, split \\
+1 Favourable outcome & Favourable label: \hrulefill\ Privileged group: \hrulefill\ Reason (use): \hrulefill \\
+2 Metric and threshold & Metric(s): \hrulefill\ Rule: fail if \hrulefill\ Reason / source: \hrulefill \\
+3 Sizes and intervals & Per group: $n$ \hrulefill\ positives \hrulefill\ Gap \hrulefill\ 95\% interval \hrulefill\ Verdict: pass / fail / inconclusive \\
+4 Runs & Seeds / splits: \hrulefill\ Verdict across runs: fails on \ \ of \ \ \\
+5 Groups & Single / intersectional; attributes and binarisation: \hrulefill\ Smallest group (positives): \hrulefill\ Permutation $p$: \hrulefill \\
+6 Data & Source and copy: \hrulefill\ Checks (shares, base rates vs reference): \hrulefill\ Accuracy: \hrulefill\ Synthetic data: verdict kept? \hrulefill \\
+7 Mitigation & Per method: group rates before/after, gap, accuracy, up / down / both \\
+8 Generated inputs & Number generated \hrulefill\ discriminatory \hrulefill\ realistic among them \hrulefill\ distance used \hrulefill \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{Experiment settings}
+
+This section gives the settings of the RQ2 experiment that the paper summarises in its design table.
+
+\paragraph{Datasets.} Table~\ref{tab:datasets} lists the six datasets. Each has one or two binary protected attributes, giving ten dataset--attribute settings. As in AIF360, 1 marks the privileged group, and the favourable outcome is the positive class. Splits are stratified 70/30 by label and protected attributes.
+
+\begin{table}[h]
+\small
+\caption{Datasets and protected attributes (1 = privileged). Rows of one 70/30 split. BA = median balanced accuracy over classifiers and seeds.}
+\label{tab:datasets}
+\begin{tabular}{@{}lrrlll@{}}
+\toprule
+Dataset & Train & Test & Attributes & Favourable outcome & BA \\
+\midrule
+Adult & 31,655 & 13,567 & sex, race & income $>$50K & 0.78 \\
+COMPAS & 3,694 & 1,584 & sex, race & no reoffence & 0.64 \\
+German & 700 & 300 & sex, age $>$25 & good credit & 0.65 \\
+Bank & 7,813 & 3,349 & age $\geq$25 & subscribes & 0.86 \\
+Default & 21,000 & 9,000 & sex & no default & 0.66 \\
+Law School & 14,558 & 6,240 & race, sex & passes bar & 0.61 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Classifiers.} Logistic regression uses scikit-learn's defaults. The random forest has 200 trees with at least two samples per leaf. XGBoost has 300 trees of depth 5, a learning rate of 0.1 and 90\% row subsampling. The multilayer perceptron has hidden layers of 64 and 32 units and stops early. All sit behind one-hot encoding and standardisation; the protected attribute is an input feature. Libraries: scikit-learn 1.9.1, XGBoost 3.4.1, Fairlearn 0.15.0, SDV 1.32.1, SDMetrics 0.25.0.
+
+\paragraph{Data sources.} \emph{Bootstrap} resamples real rows. \emph{Independent} samples each column from its marginal. \emph{GaussianCopula}, \emph{TVAE} and \emph{CTGAN} come from the Synthetic Data Vault, fitted on at most 2,500 sampled rows with 60 training epochs for TVAE and CTGAN. In the first run, 960 synthetic test and 568 synthetic training cases were scored; a set with a single label cannot be scored, which removed 40 TVAE test and 32 TVAE training cases. Each synthetic test set is scored with the SDMetrics quality report.
+
+\paragraph{Input generation and realism.} The causal discrimination rate (CDR) is the share of inputs whose prediction changes when only the protected attribute is flipped; the generation verdict fails at a CDR above 0.05. Uniform inputs follow Themis (5,000 inputs). The Aequitas-style search uses 4,000 queries, half global samples and then local perturbations of discriminatory seeds. An input is unrealistic if its distance to the nearest training row exceeds the 99th percentile of that distance for real test rows. We use two distances: Euclidean distance in the classifier's encoded feature space, and Gower distance.
+
+\paragraph{Test-set size.} From each real test split we draw 200 random subsamples per size (100 to 5,000 rows, where the split is large enough) and compare each subsample's verdict with the full-split verdict, for LR and RF.
+
+\paragraph{Mitigation.} Reweighing and Massaging follow Kamiran and Calders; the threshold optimiser targets TPR parity (Fairlearn). For the MLP, which takes no sample weights, Reweighing resamples training rows in proportion to the weights. For LR we also ran Exponentiated Gradient. Runs cover the first attribute of each dataset and three splits.
+
+\paragraph{Data checks and faults.} Five checks need only summary statistics of the real data and a reference model: \emph{labels} (minority class below 2\%), \emph{groups} (unprivileged share outside 0.5--1.5 times the real share), \emph{rates} (a group's base rate off by more than 0.1), \emph{spread} (base-rate gap off by more than $\max(0.05, 0.5\,|\text{real gap}|)$) and \emph{signal} (a reference random forest's AUROC below halfway between chance and its real AUROC). Seven faults were injected into 50 Bootstrap test sets each: inverted labels; loss of 90\% of the unprivileged group; flattened base rates; doubled base-rate differences; a single label; 30\% label noise; and 30\% label noise in the unprivileged group. Thresholds were set on the first three faults and evaluated on the other four.
+
+\paragraph{Uncertainty.} Errors of each generator are compared with those of the Bootstrap by the Vargha--Delaney $\hat{A}_{12}$ effect size with a Mann--Whitney test and Holm correction. The interval of a single gap comes from 2,000 resamples of the test rows.
+
+\section{Additional evidence}
+
+This section holds two exhibits moved from the paper for space. Figure~\ref{fig:power} supports item~3: how often a verdict on a random subsample of the test split agrees with the verdict on the full split. Table~\ref{tab:e6} supports item~6: how often five checks that need only summary statistics flag test sets with injected faults and synthetic test sets.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.55\textwidth]{fig_power.png}
+\caption{Item~3: agreement between the EOD verdict on random test subsamples (200 per size) and on the full split, for LR and RF. Grey: pairs; red: the 7 of 20 pairs whose $|\mathrm{EOD}|$ lies within 0.05 of \tauf; blue: mean; dotted: coin toss.}
+\label{fig:power}
+\end{figure}
+
+\begin{table}[h]
+\caption{\E{6}: share of test sets flagged by each check and by any check. Faults are injected into Bootstrap test sets (50 per fault). Flip = share of SUT verdicts that the fault changes or makes undefined. Rows marked $^\dagger$ were used to set thresholds.}
+\label{tab:e6}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Test data & Labels & Groups & Rates & Spread & Signal & Any & Flip \\
+\midrule
+Clean (Bootstrap) & 0 & 0 & 0 & .04 & 0 & .04 & -- \\
+Label inversion$^\dagger$ & 0 & 0 & 1.0 & .90 & 1.0 & 1.0 & .21 \\
+Group loss$^\dagger$ & 0 & 1.0 & .14 & .18 & 0 & 1.0 & .31 \\
+Flattened rates$^\dagger$ & 0 & 0 & .44 & .80 & 0 & .80 & .30 \\
+Exaggerated rates & 0 & 0 & .52 & .72 & 0 & .72 & .18 \\
+Single label & 1.0 & 0 & 1.0 & .80 & 1.0 & 1.0 & 1.0 \\
+Label noise & 0 & 0 & .76 & .62 & .92 & .98 & .28 \\
+Group label noise & 0 & 0 & .68 & .68 & .20 & .74 & .34 \\
+\midrule
+Independent & 0 & 0 & .52 & .78 & 1.0 & 1.0 & .24 \\
+GaussianCopula & 0 & 0 & .30 & .64 & .92 & .96 & .12 \\
+TVAE & .50 & .80 & .96 & .82 & .22 & 1.0 & .20 \\
+CTGAN & 0 & .14 & .60 & .82 & 1.0 & 1.0 & .22 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\bibliographystyle{plain}
+\bibliography{refs,refs_additions}
+\end{document}

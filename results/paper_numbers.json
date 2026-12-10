@@ -1,0 +1,260 @@
+{
+ "systems": 40,
+ "decided_systems": 21,
+ "item5_permutation": {
+  "null_q95_median": 0.099,
+  "share_null_q95_above_tau": 0.494,
+  "share_gaps_above_tau_significant": 0.86
+ },
+ "noise": {
+  "all": [
+   0.111,
+   0.071,
+   0.148
+  ],
+  "decided": [
+   0.039,
+   0.014,
+   0.069
+  ],
+  "split_vs_majority": 0.135
+ },
+ "controls": {
+  "column order": 0.025,
+  "noise feature": 0.058,
+  "row order": 0.05
+ },
+ "controls_without_German_MLP": {
+  "column order": 0.026,
+  "noise feature": 0.044,
+  "row order": 0.053
+ },
+ "item6_quality_vs_flip_spearman": -0.0,
+ "item7_levelling": {
+  "runs": 216,
+  "improvements": 141,
+  "down only": 57,
+  "neither": 34,
+  "both": 32,
+  "up only": 18,
+  "lower_better_off_share": 0.631,
+  "without_minimum_any_fall_share": 0.894,
+  "threshold_optimiser": {
+   "down only": 31,
+   "up only": 17,
+   "neither": 5,
+   "both": 1
+  }
+ },
+ "item8_gower_unrealistic_median": {
+  "Search": 0.997,
+  "Uniform": 0.992
+ },
+ "rates": {
+  "item1 favourable (TNRD)": {
+   "all": [
+    0.29,
+    0.163,
+    0.425
+   ],
+   "decided": [
+    0.171,
+    0.03,
+    0.39
+   ]
+  },
+  "item2 SPD": {
+   "all": [
+    0.275,
+    0.134,
+    0.436
+   ],
+   "decided": [
+    0.129,
+    0.011,
+    0.444
+   ]
+  },
+  "item2 AOD": {
+   "all": [
+    0.198,
+    0.107,
+    0.3
+   ],
+   "decided": [
+    0.071,
+    0.0,
+    0.218
+   ]
+  },
+  "item2 DI four-fifths": {
+   "all": [
+    0.278,
+    0.07,
+    0.539
+   ],
+   "decided": [
+    0.143,
+    0.0,
+    0.467
+   ]
+  },
+  "item2 tau 0.05": {
+   "all": [
+    0.27,
+    0.125,
+    0.417
+   ],
+   "decided": [
+    0.1,
+    0.019,
+    0.229
+   ]
+  },
+  "item2 tau 0.20": {
+   "all": [
+    0.265,
+    0.131,
+    0.444
+   ],
+   "decided": [
+    0.176,
+    0.0,
+    0.435
+   ]
+  },
+  "item4 seed (RF, XGB, MLP)": {
+   "all": [
+    0.1,
+    0.041,
+    0.153
+   ],
+   "decided": [
+    0.053,
+    0.003,
+    0.121
+   ],
+   "without German MLP": 0.086
+  },
+  "item4 seed (MLP)": {
+   "all": [
+    0.16,
+    0.067,
+    0.245
+   ],
+   "without German MLP": 0.125
+  },
+  "item5 intersectional": {
+   "all": [
+    0.294,
+    0.094,
+    0.45
+   ],
+   "decided": 0.04,
+   "decided_systems": 5,
+   "min30_all": 0.287
+  },
+  "item6 synthetic test (train-fit)": {
+   "CTGAN": {
+    "all": [
+     0.212,
+     0.062,
+     0.389
+    ],
+    "decided": 0.119,
+    "real failures that pass": 0.625
+   },
+   "GaussianCopula": {
+    "all": [
+     0.175,
+     0.069,
+     0.261
+    ],
+    "decided": 0.119,
+    "real failures that pass": 0.375
+   },
+   "TVAE": {
+    "all": [
+     0.25,
+     0.05,
+     0.444
+    ],
+    "decided": 0.238,
+    "real failures that pass": 0.5
+   }
+  },
+  "item8 uniform inputs": {
+   "all": 0.3,
+   "decided": 0.238
+  }
+ },
+ "audit": {
+  "studies": 60,
+  "items": {
+   "item1": {
+    "applicable": 42,
+    "full": 9,
+    "part": 27,
+    "not": 6,
+    "pct_full": 21
+   },
+   "item2": {
+    "applicable": 60,
+    "full": 33,
+    "part": 27,
+    "not": 0,
+    "pct_full": 55
+   },
+   "item3": {
+    "applicable": 60,
+    "full": 39,
+    "part": 15,
+    "not": 6,
+    "pct_full": 65
+   },
+   "item4": {
+    "applicable": 60,
+    "full": 45,
+    "part": 8,
+    "not": 7,
+    "pct_full": 75
+   },
+   "item5": {
+    "applicable": 60,
+    "full": 46,
+    "part": 14,
+    "not": 0,
+    "pct_full": 77
+   },
+   "item6": {
+    "applicable": 60,
+    "full": 12,
+    "part": 47,
+    "not": 1,
+    "pct_full": 20
+   },
+   "item7": {
+    "applicable": 54,
+    "full": 1,
+    "part": 3,
+    "not": 50,
+    "pct_full": 2
+   },
+   "item8": {
+    "applicable": 30,
+    "full": 6,
+    "part": 15,
+    "not": 9,
+    "pct_full": 20
+   }
+  },
+  "median_full": 3.0,
+  "range": [
+   0,
+   6
+  ],
+  "three_or_fewer": 32,
+  "four": 18,
+  "five_or_six": 10
+ }
+}

@@ -1,0 +1,26 @@
+stage,step,records
+Identification,Scopus records,1964.0
+Identification,IEEE Xplore records,828.0
+Identification,ACM Digital Library records,320.0
+Identification,Records identified,3112.0
+Identification,Duplicates removed (across and within databases),877.0
+Identification,Unique records,2235.0
+Identification,Excluded: published before 2017,32.0
+Identification,"Excluded: reviews, books, editorials",244.0
+Stage 1 fairness testing,Records on fairness testing and bias mitigation,1959.0
+Stage 1 fairness testing,Excluded: not in a protocol SE venue,1837.0
+Stage 2 SE context,Records in protocol SE venues,122.0
+Stage 2 SE context,Excluded at title and abstract,61.0
+Stage 2 SE context,  of which E3,21.0
+Stage 2 SE context,  of which E4,13.0
+Stage 2 SE context,  of which I4,8.0
+Stage 2 SE context,  of which E1,6.0
+Stage 2 SE context,  of which E2,6.0
+Stage 2 SE context,  of which E6,3.0
+Stage 2 SE context,  of which E7,2.0
+Stage 2 SE context,  of which I3,1.0
+Stage 2 SE context,  of which I1,1.0
+Stage 3 tabular data,Full texts on tabular classifiers assessed,61.0
+Stage 3 tabular data,Excluded at full text,
+Stage 3 tabular data,Added by backward snowballing,
+Stage 3 tabular data,Studies included in the audit,

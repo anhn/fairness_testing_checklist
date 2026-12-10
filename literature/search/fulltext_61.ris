@@ -1,0 +1,1005 @@
+TY  - CONF
+AU  - Galhotra, S.
+AU  - Brun, Y.
+AU  - Meliou, A.
+TI  - Fairness testing: Testing software for discrimination
+PY  - 2017
+T2  - Proceedings of the ACM SIGSOFT Symposium on the Foundations of Software Engineering
+DO  - 10.1145/3106237.3106277
+UR  - https://doi.org/10.1145/3106237.3106277
+AB  - This paper defines software fairness and discrimination and develops a testing-based method for measuring if and howmuch software discriminates, focusing on causality in discriminatory behavior. Evidence of software discrimination has been found in modern software systems that recommend criminal sentences, grant access to financial products, and determine who is allowed to participate in promotions. Our approach, Themis, generates efficient test suites to measure discrimination. Given a schema describing valid system inputs, Themis generates discrimination tests automatically and does not require an oracle. We evaluate Themis on 20 software systems, 12 of which come from prior work with explicit focus on avoiding discrimination. We find that (1) Themis is effective at discovering software discrimination, (2) state-of-the-art techniques for removing discrimination from algorithms fail in many situations, at times discriminating against as much as 98% of an input subdomain, (3) Themis optimizations are effective at producing efficient test suites for measuring discrimination, and (4) Themis is more efficient on systems that exhibit more discrimination. We thus demonstrate that fairness testing is a critical aspect of the software development cycle in domains with possible discrimination and provide initial tools for measuring software discrimination. © 2017 Copyright held by the owner/author(s).
+ID  - R001
+N1  - R001; screening: include; Themis fairness testing evaluated on 20 decision-making software systems
+KW  - R001
+ER  - 
+
+TY  - CONF
+AU  - Udeshi, S.
+AU  - Arora, P.
+AU  - Chattopadhyay, S.
+TI  - Automated directed fairness testing
+PY  - 2018
+T2  - ASE 2018 - Proceedings of the 33rd ACM/IEEE International Conference on Automated Software Engineering
+DO  - 10.1145/3238147.3238165
+UR  - https://doi.org/10.1145/3238147.3238165
+AB  - Fairness is a critical trait in decision making. As machine-learning models are increasingly being used in sensitive application domains (e.g. education and employment) for decision making, it is crucial that the decisions computed by such models are free of unintended bias. But how can we automatically validate the fairness of arbitrary machine-learning models? For a given machine-learning model and a set of sensitive input parameters, our Aeqitas approach automatically discovers discriminatory inputs that highlight fairness violation. At the core of Aeqitas are three novel strategies to employ probabilistic search over the input space with the objective of uncovering fairness violation. Our Aeqitas approach leverages inherent robustness property in common machine-learning models to design and implement scalable test generation methodologies. An appealing feature of our generated test inputs is that they can be systematically added to the training set of the underlying model and improve its fairness. To this end, we design a fully automated module that guarantees to improve the fairness of the model. We implemented Aeqitas and we have evaluated it on six state-of-the-art classifiers. Our subjects also include a classifier that was designed with fairness in mind. We show that Aeqitas effectively generates inputs to uncover fairness violation in all the subject classifiers and systematically improves the fairness of respective models using the generated test inputs. In our evaluation, Aeqitas generates up to 70% discriminatory inputs (w.r.t. the total number of inputs generated) and leverages these inputs to improve the fairness up to 94%. © 2018 Association for Computing Machinery.
+ID  - R002
+N1  - R002; screening: include; Aequitas discriminatory input generation on six classifiers
+KW  - R002
+ER  - 
+
+TY  - CONF
+AU  - Aggarwal, A.
+AU  - Lohia, P.
+AU  - Nagar, S.
+AU  - Dey, K.
+AU  - Saha, D.
+TI  - Black box fairness testing of machine learning models
+PY  - 2019
+T2  - ESEC/FSE 2019 - Proceedings of the 2019 27th ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering
+DO  - 10.1145/3338906.3338937
+UR  - https://doi.org/10.1145/3338906.3338937
+AB  - Any given AI system cannot be accepted unless its trustworthiness is proven. An important characteristic of a trustworthy AI system is the absence of algorithmic bias. 'Individual discrimination' exists when a given individual different from another only in 'protected attributes' (e.g., age, gender, race, etc.) receives a different decision outcome from a given machine learning (ML) model as compared to the other individual. The current work addresses the problem of detecting the presence of individual discrimination in given ML models. Detection of individual discrimination is test-intensive in a black-box setting, which is not feasible for non-trivial systems. We propose a methodology for auto-generation of test inputs, for the task of detecting individual discrimination. Our approach combines two well-established techniques - symbolic execution and local explainability for effective test case generation. We empirically show that our approach to generate test cases is very effective as compared to the best-known benchmark systems that we examine. © 2019 ACM.
+ID  - R007
+N1  - R007; screening: include; Black-box individual discrimination test generation, empirical comparison
+KW  - R007
+ER  - 
+
+TY  - CONF
+AU  - Chakraborty, J.
+AU  - Majumder, S.
+AU  - Yu, Z.
+AU  - Menzies, T.
+TI  - Fairway: A way to build fair ML software
+PY  - 2020
+T2  - ESEC/FSE 2020 - Proceedings of the 28th ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering
+DO  - 10.1145/3368089.3409697
+UR  - https://doi.org/10.1145/3368089.3409697
+AB  - Machine learning software is increasingly being used to make decisions that affect people's lives. But sometimes, the core part of this software (the learned model), behaves in a biased manner that gives undue advantages to a specific group of people (where those groups are determined by sex, race, etc.). This "algorithmic discrimination"in the AI software systems has become a matter of serious concern in the machine learning and software engineering community. There have been works done to find "algorithmic bias"or "ethical bias"in the software system. Once the bias is detected in the AI software system, the mitigation of bias is extremely important. In this work, we a)explain how ground-truth bias in training data affects machine learning model fairness and how to find that bias in AI software,b)propose a method Fairway which combines pre-processing and in-processing approach to remove ethical bias from training data and trained model. Our results show that we can find bias and mitigate bias in a learned model, without much damaging the predictive performance of that model. We propose that (1) testing for bias and (2) bias mitigation should be a routine part of the machine learning software development life cycle. Fairway offers much support for these two purposes. © 2020 ACM.
+ID  - R010
+N1  - R010; screening: include; Fairway mitigation method for ML software
+KW  - R010
+ER  - 
+
+TY  - CONF
+AU  - Chakraborty, J.
+AU  - Peng, K.
+AU  - Menzies, T.
+TI  - Making Fair ML Software using Trustworthy Explanation
+PY  - 2020
+T2  - Proceedings - 2020 35th IEEE/ACM International Conference on Automated Software Engineering, ASE 2020
+DO  - 10.1145/3324884.3418932
+UR  - https://doi.org/10.1145/3324884.3418932
+AB  - Machine learning software is being used in many applications (finance, hiring, admissions, criminal justice) having huge social impact. But sometimes the behavior of this software is biased and it shows discrimination based on some sensitive attributes such as sex, race etc. Prior works concentrated on finding and mitigating bias in ML models. A recent trend is using instance-based model-agnostic explanation methods such as LIME[36] to find out bias in the model prediction. Our work concentrates on finding shortcomings of current bias measures and explanation methods. We show how our proposed method based on K nearest neighbors can overcome those shortcomings and find the underlying bias of black box models. Our results are more trustworthy and helpful for the practitioners. Finally, We describe our future framework combining explanation and planning to build fair software. © 2020 ACM.
+ID  - R011
+N1  - R011; screening: unsure; Bias detection method; may be a short new-ideas paper, check length
+KW  - R011
+ER  - 
+
+TY  - CONF
+AU  - Zhang, P.
+AU  - Wang, J.
+AU  - Sun, J.
+AU  - Dong, G.
+AU  - Wang, X.
+AU  - Wang, X.
+AU  - Dong, J.S.
+AU  - Dai, T.
+TI  - White-box fairness testing through adversarial sampling
+PY  - 2020
+T2  - Proceedings - International Conference on Software Engineering
+DO  - 10.1145/3377811.3380331
+UR  - https://doi.org/10.1145/3377811.3380331
+AB  - Although deep neural networks (DNNs) have demonstrated astonishing performance in many applications, there are still concerns on their dependability. One desirable property of DNN for applications with societal impact is fairness (i.e., non-discrimination). In this work, we propose a scalable approach for searching individual discriminatory instances of DNN. Compared with state-of-theart methods, our approach only employs lightweight procedures like gradient computation and clustering, which makes it significantly more scalable than existing methods. Experimental results show that our approach explores the search space more effectively (9 times) and generates much more individual discriminatory instances (25 times) using much less time (half to 1/7) .  © 2020 Association for Computing Machinery.
+ID  - R012
+N1  - R012; screening: include; ADF searches individual discriminatory instances of DNNs
+KW  - R012
+ER  - 
+
+TY  - CONF
+AU  - Chakraborty, J.
+AU  - Majumder, S.
+AU  - Menzies, T.
+TI  - Bias in machine learning software: Why? how? what to do?
+PY  - 2021
+T2  - ESEC/FSE 2021 - Proceedings of the 29th ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering
+DO  - 10.1145/3468264.3468537
+UR  - https://doi.org/10.1145/3468264.3468537
+AB  - Increasingly, software is making autonomous decisions in case of criminal sentencing, approving credit cards, hiring employees, and so on. Some of these decisions show bias and adversely affect certain social groups (e.g. those defined by sex, race, age, marital status). Many prior works on bias mitigation take the following form: change the data or learners in multiple ways, then see if any of that improves fairness. Perhaps a better approach is to postulate root causes of bias and then applying some resolution strategy. This paper postulates that the root causes of bias are the prior decisions that affect-(a) what data was selected and (b) the labels assigned to those examples. Our Fair-SMOTE algorithm removes biased labels; and rebalances internal distributions such that based on sensitive attribute, examples are equal in both positive and negative classes. On testing, it was seen that this method was just as effective at reducing bias as prior approaches. Further, models generated via Fair-SMOTE achieve higher performance (measured in terms of recall and F1) than other state-of-the-art fairness improvement algorithms. To the best of our knowledge, measured in terms of number of analyzed learners and datasets, this study is one of the largest studies on bias mitigation yet presented in the literature.  © 2021 ACM.
+ID  - R014
+N1  - R014; screening: include; Fair-SMOTE mitigation evaluated against prior approaches
+KW  - R014
+ER  - 
+
+TY  - CONF
+AU  - Zhang, L.
+AU  - Zhang, Y.
+AU  - Zhang, M.
+TI  - Efficient white-box fairness testing through gradient search
+PY  - 2021
+T2  - ISSTA 2021 - Proceedings of the 30th ACM SIGSOFT International Symposium on Software Testing and Analysis
+DO  - 10.1145/3460319.3464820
+UR  - https://doi.org/10.1145/3460319.3464820
+AB  - Deep learning (DL) systems are increasingly deployed for autonomous decision-making in a wide range of applications. Apart from the robustness and safety, fairness is also an important property that a well-designed DL system should have. To evaluate and improve individual fairness of a model, systematic test case generation for identifying individual discriminatory instances in the input space is essential. In this paper, we propose a framework EIDIG for efficiently discovering individual fairness violation. Our technique combines a global generation phase for rapidly generating a set of diverse discriminatory seeds with a local generation phase for generating as many individual discriminatory instances as possible around these seeds under the guidance of the gradient of the model output. In each phase, prior information at successive iterations is fully exploited to accelerate convergence of iterative optimization or reduce frequency of gradient calculation. Our experimental results show that, on average, our approach EIDIG generates 19.11% more individual discriminatory instances with a speedup of 121.49% when compared with the state-of-the-art method and mitigates individual discrimination by 80.03% with a limited accuracy loss after retraining. © 2021 ACM.
+ID  - R016
+N1  - R016; screening: include; settled in pilot discussion
+KW  - R016
+ER  - 
+
+TY  - CONF
+AU  - Hort, M.
+AU  - Zhang, J.M.
+AU  - Sarro, F.
+AU  - Harman, M.
+TI  - Fairea: A model behaviour mutation approach to benchmarking bias mitigation methods
+PY  - 2021
+T2  - ESEC/FSE 2021 - Proceedings of the 29th ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering
+DO  - 10.1145/3468264.3468565
+UR  - https://doi.org/10.1145/3468264.3468565
+AB  - The increasingly wide uptake of Machine Learning (ML) has raised the significance of the problem of tackling bias (i.e., unfairness), making it a primary software engineering concern. In this paper, we introduce Fairea, a model behaviour mutation approach to benchmarking ML bias mitigation methods. We also report on a large-scale empirical study to test the effectiveness of 12 widely-studied bias mitigation methods. Our results reveal that, surprisingly, bias mitigation methods have a poor effectiveness in 49% of the cases. In particular, 15% of the mitigation cases have worse fairness-accuracy trade-offs than the baseline established by Fairea; 34% of the cases have a decrease in accuracy and an increase in bias. Fairea has been made publicly available for software engineers and researchers to evaluate their bias mitigation methods.  © 2021 ACM.
+ID  - R017
+N1  - R017; screening: include; settled in pilot discussion
+KW  - R017
+ER  - 
+
+TY  - CONF
+AU  - Zhang, M.
+AU  - Sun, J.
+TI  - Adaptive fairness improvement based on causality analysis
+PY  - 2022
+T2  - ESEC/FSE 2022 - Proceedings of the 30th ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering
+DO  - 10.1145/3540250.3549103
+UR  - https://doi.org/10.1145/3540250.3549103
+AB  - Given a discriminating neural network, the problem of fairness improvement is to systematically reduce discrimination without significantly scarifies its performance (i.e., accuracy). Multiple categories of fairness improving methods have been proposed for neural networks, including pre-processing, in-processing and post-processing. Our empirical study however shows that these methods are not always effective (e.g., they may improve fairness by paying the price of huge accuracy drop) or even not helpful (e.g., they may even worsen both fairness and accuracy). In this work, we propose an approach which adaptively chooses the fairness improving method based on causality analysis. That is, we choose the method based on how the neurons and attributes responsible for unfairness are distributed among the input attributes and the hidden neurons. Our experimental evaluation shows that our approach is effective (i.e., always identify the best fairness improving method) and efficient (i.e., with an average time overhead of 5 minutes).  © 2022 ACM.
+ID  - R018
+N1  - R018; screening: include; Adaptive choice of fairness improvement method for neural networks
+KW  - R018
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, P.
+AU  - Wang, J.
+AU  - Sun, J.
+AU  - Wang, X.
+AU  - Dong, G.
+AU  - Wang, X.
+AU  - Dai, T.
+AU  - Dong, J.S.
+TI  - Automatic Fairness Testing of Neural Classifiers Through Adversarial Sampling
+PY  - 2022
+T2  - IEEE Transactions on Software Engineering
+DO  - 10.1109/TSE.2021.3101478
+UR  - https://doi.org/10.1109/TSE.2021.3101478
+AB  - Although deep learning has demonstrated astonishing performance in many applications, there are still concerns about its dependability. One desirable property of deep learning applications with societal impact is fairness (i.e., non-discrimination). Unfortunately, discrimination might be intrinsically embedded into the models due to the discrimination in the training data. As a countermeasure, fairness testing systemically identifies discriminatory samples, which can be used to retrain the model and improve the model's fairness. Existing fairness testing approaches however have two major limitations. First, they only work well on traditional machine learning models and have poor performance (e.g., effectiveness and efficiency) on deep learning models. Second, they only work on simple structured (e.g., tabular) data and are not applicable for domains such as text. In this work, we bridge the gap by proposing a scalable and effective approach for systematically searching for discriminatory samples while extending existing fairness testing approaches to address a more challenging domain, i.e., text classification. Compared with state-of-the-art methods, our approach only employs lightweight procedures like gradient computation and clustering, which is significantly more scalable and effective. Experimental results show that on average, our approach explores the search space much more effectively (9.62 and 2.38 times more than the state-of-the-art methods respectively on tabular and text datasets) and generates much more discriminatory samples (24.95 and 2.68 times) within a same reasonable time. Moreover, the retrained models reduce discrimination by 57.2 and 60.2 percent respectively on average. © 1976-2012 IEEE.
+ID  - R020
+N1  - R020; screening: include; settled in pilot discussion
+KW  - R020
+ER  - 
+
+TY  - CONF
+AU  - Fan, M.
+AU  - Wei, W.
+AU  - Jin, W.
+AU  - Yang, Z.
+AU  - Liu, T.
+TI  - Explanation-Guided Fairness Testing through Genetic Algorithm
+PY  - 2022
+T2  - Proceedings - International Conference on Software Engineering
+DO  - 10.1145/3510003.3510137
+UR  - https://doi.org/10.1145/3510003.3510137
+AB  - The fairness characteristic is a critical attribute of trusted AI systems. A plethora of research has proposed diverse methods for individual fairness testing. However, they are suffering from three major limitations, i.e., low efficiency, low effectiveness, and model-specificity. This work proposes ExpGA, an explanation-guided fairness testing approach through a genetic algorithm (GA). ExpGA employs the explanation results generated by interpretable methods to collect high-quality initial seeds, which are prone to derive discriminatory samples by slightly modifying feature values. ExpGA then adopts GA to search discriminatory sample candidates by optimizing a fitness value. Benefiting from this combination of explanation results and GA, ExpGA is both efficient and effective to detect discriminatory individuals. Moreover, ExpGA only requires prediction probabilities of the tested model, resulting in a better generalization capability to various models. Experiments on multiple real-world benchmarks, including tabular and text datasets, show that ExpGA presents higher efficiency and effectiveness than four state-of-the-art approaches. © 2022 ACM.
+ID  - R023
+N1  - R023; screening: include; ExpGA fairness testing on tabular and text benchmarks
+KW  - R023
+ER  - 
+
+TY  - CONF
+AU  - Tizpaz-Niari, S.
+AU  - Kumar, A.
+AU  - Tan, G.
+AU  - Trivedi, A.
+TI  - Fairness-aware Configuration of Machine Learning Libraries
+PY  - 2022
+T2  - Proceedings - International Conference on Software Engineering
+DO  - 10.1145/3510003.3510202
+UR  - https://doi.org/10.1145/3510003.3510202
+AB  - This paper investigates the parameter space of machine learning (ML) algorithms in aggravating or mitigating fairness bugs. Data-driven software is increasingly applied in social-critical applications where ensuring fairness is of paramount importance. The existing approaches focus on addressing fairness bugs by either modifying the input dataset or modifying the learning algorithms. On the other hand, the selection of hyperparameters, which provide finer controls of ML algorithms, may enable a less intrusive approach to influence the fairness. Can hyperparameters amplify or suppress discrimination present in the input dataset? How can we help programmers in detecting, understanding, and exploiting the role of hyperparameters to improve the fairness? We design three search-based software testing algorithms to un-cover the precision-fairness frontier of the hyperparameter space. We complement these algorithms with statistical debugging to explain the role of these parameters in improving fairness. We implement the proposed approaches in the tool Parfait-ML (PARameter FAIrness Testing for ML Libraries) and show its effectiveness and utility over five mature ML algorithms as used in six social-critical applications. In these applications, our approach successfully iden-tified hyperparameters that significantly improve (vis-a-vis the state-of-the-art techniques) the fairness without sacrificing precision. Surprisingly, for some algorithms (e.g., random forest), our approach showed that certain configuration of hyperparameters (e.g., restricting the search space of attributes) can amplify biases across applications. Upon further investigation, we found intuitive explanations of these phenomena, and the results corroborate simi-lar observations from the literature. © 2022 ACM.
+ID  - R025
+N1  - R025; screening: include; Search-based fairness testing of hyperparameters, a testing technique
+KW  - R025
+ER  - 
+
+TY  - CONF
+AU  - Chen, Z.
+AU  - Zhang, J.M.
+AU  - Sarro, F.
+AU  - Harman, M.
+TI  - MAAT: a novel ensemble approach to addressing fairness and performance bugs for machine learning software
+PY  - 2022
+T2  - ESEC/FSE 2022 - Proceedings of the 30th ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering
+DO  - 10.1145/3540250.3549093
+UR  - https://doi.org/10.1145/3540250.3549093
+AB  - Machine Learning (ML) software can lead to unfair and unethical decisions, making software fairness bugs an increasingly significant concern for software engineers. However, addressing fairness bugs often comes at the cost of introducing more ML performance (e.g., accuracy) bugs. In this paper, we propose MAAT, a novel ensemble approach to improving fairness-performance trade-off for ML software. Conventional ensemble methods combine different models with identical learning objectives. MAAT, instead, combines models optimized for different objectives: fairness and ML performance. We conduct an extensive evaluation of MAAT with 5 state-of-the-art methods, 9 software decision tasks, and 15 fairness-performance measurements. The results show that MAAT significantly outperforms the state-of-the-art. In particular, MAAT beats the trade-off baseline constructed by a recent benchmarking tool in 92.2% of the overall cases evaluated, 12.2 percentage points more than the best technique currently available. Moreover, the superiority of MAAT over the state-of-the-art holds on all the tasks and measurements that we study. We have made publicly available the code and data of this work to allow for future replication and extension.  © 2022 ACM.
+ID  - R026
+N1  - R026; screening: include; MAAT ensemble mitigation on 9 decision tasks
+KW  - R026
+ER  - 
+
+TY  - CONF
+AU  - Zheng, H.
+AU  - Chen, Z.
+AU  - Du, T.
+AU  - Zhang, X.
+AU  - Cheng, Y.
+AU  - Ti, S.
+AU  - Wang, J.
+AU  - Yu, Y.
+AU  - Chen, J.
+TI  - NeuronFair: Interpretable White-Box Fairness Testing through Biased Neuron Identification
+PY  - 2022
+T2  - Proceedings - International Conference on Software Engineering
+DO  - 10.1145/3510003.3510123
+UR  - https://doi.org/10.1145/3510003.3510123
+AB  - Deep neural networks (DNNs) have demonstrated their outper-formance in various domains. However, it raises a social concern whether DNNs can produce reliable and fair decisions especially when they are applied to sensitive domains involving valuable re-source allocation, such as education, loan, and employment. It is crucial to conduct fairness testing before DNNs are reliably de-ployed to such sensitive domains, i.e., generating as many instances as possible to uncover fairness violations. However, the existing testing methods are still limited from three aspects: interpretabil-ity, performance, and generalizability. To overcome the challenges, we propose NeuronFair, a new DNN fairness testing framework that differs from previous work in several key aspects: (1) inter-pretable - it quantitatively interprets DNNs' fairness violations for the biased decision; (2) effective - it uses the interpretation results to guide the generation of more diverse instances in less time; (3) generic - it can handle both structured and unstructured data. Extensive evaluations across 7 datasets and the corresponding DNNs demonstrate NeuronFair's superior performance. For instance, on structured datasets, it generates much more instances ( ×5.84) and saves more time (with an average speedup of 534.56%) compared with the state-of-the-art methods. Besides, the instances of NeuronFair can also be leveraged to improve the fairness of the biased DNNs, which helps build more fair and trustworthy deep learning systems. The code of NeuronFair is open-sourced at https:/github.com/haibinzheng/NeuronFair. © 2022 ACM.
+ID  - R028
+N1  - R028; screening: include; NeuronFair DNN fairness testing, includes structured datasets
+KW  - R028
+ER  - 
+
+TY  - CONF
+AU  - Tao, G.
+AU  - Sun, W.
+AU  - Han, T.
+AU  - Fang, C.
+AU  - Zhang, X.
+TI  - RULER: discriminative and iterative adversarial training for deep neural network fairness
+PY  - 2022
+T2  - ESEC/FSE 2022 - Proceedings of the 30th ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering
+DO  - 10.1145/3540250.3549169
+UR  - https://doi.org/10.1145/3540250.3549169
+AB  - Deep Neural Networks (DNNs) are becoming an integral part of many real-world applications, such as autonomous driving and financial management. While these models enable autonomy, there are however concerns regarding their ethics in decision making. For instance, fairness is an aspect that requires particular attention. A number of fairness testing techniques have been proposed to address this issue, e.g., by generating test cases called individual discriminatory instances for repairing DNNs. Although they have demonstrated great potential, they tend to generate many test cases that are not directly effective in improving fairness and incur substantial computation overhead. We propose a new model repair technique, RULER, by discriminating sensitive and non-sensitive attributes during test case generation for model repair. The generated cases are then used in training to improve DNN fairness. RULER balances the trade-off between accuracy and fairness by decomposing the training procedure into two phases and introducing a novel iterative adversarial training method for fairness. Compared to the state-of-the-art techniques on four datasets, RULER has 7-28 times more effective repair test cases generated, is 10-15 times faster in test generation, and has 26-43% more fairness improvement on average.  © 2022 ACM.
+ID  - R029
+N1  - R029; screening: include; RULER fairness repair of DNNs on four datasets
+KW  - R029
+ER  - 
+
+TY  - CONF
+AU  - Li, Y.
+AU  - Meng, L.
+AU  - Chen, L.
+AU  - Yu, L.
+AU  - Wu, D.
+AU  - Zhou, Y.
+AU  - Xu, B.
+TI  - Training Data Debugging for the Fairness of Machine Learning Software
+PY  - 2022
+T2  - Proceedings - International Conference on Software Engineering
+DO  - 10.1145/3510003.3510091
+UR  - https://doi.org/10.1145/3510003.3510091
+AB  - With the widespread application of machine learning (ML) software, especially in high-risk tasks, the concern about their unfairness has been raised towards both developers and users of ML software. The unfairness of ML software indicates the software behavior affected by the sensitive features (e.g., sex), which leads to biased and illegal decisions and has become a worthy problem for the whole software engineering community. According to the 'data-driven' programming paradigm of ML software, we consider the root cause of the unfairness as biased features in training data. Inspired by software debugging, we propose a novel method, Linear-regression based Training Data Debugging (LTDD), to debug feature values in training data, i.e., (a) identify which features and which parts of them are biased, and (b) exclude the biased parts of such features to recover as much valuable and unbiased information as possible to build fair ML software. We conduct an extensive study on nine data sets and three classifiers to evaluate the effect of our method LTDD compared with four baseline methods. Experimental results show that (a) LTDD can better improve the fairness of ML software with less or comparable damage to the performance, and (b) LTDD is more actionable for fairness improvement in realistic scenarios. © 2022 ACM.
+ID  - R031
+N1  - R031; screening: include; LTDD training data debugging on nine datasets, three classifiers
+KW  - R031
+ER  - 
+
+TY  - JOUR
+AU  - Chen, Z.
+AU  - Zhang, J.M.
+AU  - Sarro, F.
+AU  - Harman, M.
+TI  - A Comprehensive Empirical Study of Bias Mitigation Methods for Machine Learning Classifiers
+PY  - 2023
+T2  - ACM Transactions on Software Engineering and Methodology
+DO  - 10.1145/3583561
+UR  - https://doi.org/10.1145/3583561
+AB  - Software bias is an increasingly important operational concern for software engineers. We present a large-scale, comprehensive empirical study of 17 representative bias mitigation methods for Machine Learning (ML) classifiers, evaluated with 11 ML performance metrics (e.g., accuracy), 4 fairness metrics, and 20 types of fairness-performance tradeoff assessment, applied to 8 widely-adopted software decision tasks. The empirical coverage is much more comprehensive, covering the largest numbers of bias mitigation methods, evaluation metrics, and fairness-performance tradeoff measures compared to previous work on this important software property. We find that (1) the bias mitigation methods significantly decrease ML performance in 53% of the studied scenarios (ranging between 42%∼66% according to different ML performance metrics); (2) the bias mitigation methods significantly improve fairness measured by the 4 used metrics in 46% of all the scenarios (ranging between 24%∼59% according to different fairness metrics); (3) the bias mitigation methods even lead to decrease in both fairness and ML performance in 25% of the scenarios; (4) the effectiveness of the bias mitigation methods depends on tasks, models, the choice of protected attributes, and the set of metrics used to assess fairness and ML performance; (5) there is no bias mitigation method that can achieve the best tradeoff in all the scenarios. The best method that we find outperforms other methods in 30% of the scenarios. Researchers and practitioners need to choose the bias mitigation method best suited to their intended application scenario(s). © 2023 Copyright held by the owner/author(s). Publication rights licensed to ACM.
+ID  - R032
+N1  - R032; screening: include; settled in pilot discussion
+KW  - R032
+ER  - 
+
+TY  - JOUR
+AU  - Majumder, S.
+AU  - Chakraborty, J.
+AU  - Bai, G.R.
+AU  - Stolee, K.T.
+AU  - Menzies, T.
+TI  - Fair Enough: Searching for Sufficient Measures of Fairness
+PY  - 2023
+T2  - ACM Transactions on Software Engineering and Methodology
+DO  - 10.1145/3585006
+UR  - https://doi.org/10.1145/3585006
+AB  - Testing machine learning software for ethical bias has become a pressing current concern. In response, recent research has proposed a plethora of new fairness metrics, for example, the dozens of fairness metrics in the IBM AIF360 toolkit. This raises the question: How can any fairness tool satisfy such a diverse range of goals? While we cannot completely simplify the task of fairness testing, we can certainly reduce the problem. This article shows that many of those fairness metrics effectively measure the same thing. Based on experiments using seven real-world datasets, we find that (a) 26 classification metrics can be clustered into seven groups and (b) four dataset metrics can be clustered into three groups. Further, each reduced set may actually predict different things. Hence, it is no longer necessary (or even possible) to satisfy all fairness metrics. In summary, to simplify the fairness testing problem, we recommend the following steps: (1) determine what type of fairness is desirable (and we offer a handful of such types), then (2) lookup those types in our clusters, and then (3) just test for one item per cluster.For the purpose of reproducibility, our scripts and data are available at https://github.com/Repoanon ymous/Fairness_Metrics. © 2023 Copyright held by the owner/author(s). Publication rights licensed to ACM.
+ID  - R035
+N1  - R035; screening: include; Empirical clustering of fairness metrics on seven datasets
+KW  - R035
+ER  - 
+
+TY  - JOUR
+AU  - Peng, K.
+AU  - Chakraborty, J.
+AU  - Menzies, T.
+TI  - FairMask: Better Fairness via Model-Based Rebalancing of Protected Attributes
+PY  - 2023
+T2  - IEEE Transactions on Software Engineering
+DO  - 10.1109/TSE.2022.3220713
+UR  - https://doi.org/10.1109/TSE.2022.3220713
+AB  - Context: Machine learning software can generate models that inappropriately discriminate against specific protected social groups (e.g., groups based on gender, ethnicity, etc.). Motivated by those results, software engineering researchers have proposed many methods for mitigating those discriminatory effects. While those methods are effective in mitigating bias, few of them can provide explanations on what is the root cause of bias. Objective: We aim to better detect and mitigate algorithmic discrimination in machine learning software problems. Method: Here we propose FairMask a model-based extrapolation method that is capable of both mitigating bias and explaining the cause. In our FairMask approach, protected attributes are represented by models learned from the other independent variables (and these models offer extrapolations over the space between existing examples). We then use the extrapolation models to relabel protected attributes later seen in testing data or deployment time. Our approach aims to offset the biased predictions of the classification model by rebalancing the distribution of protected attributes. Results: The experiments of this paper show that, without compromising (original) model performance, FairMask can achieve significantly better group and individual fairness (as measured in different metrics) than benchmark methods. Moreover, compared to another instance-based rebalancing method, our model-based approach shows faster runtime and thus better scalability. Conclusion: Algorithmic decision bias can be removed via extrapolation that corrects the misleading latent correlation between the protected attributes and other non-protected ones. As evidence for this, our proposed FairMask is not only performance-wise better (measured by fairness and performance metrics) than two state-of-the-art fairness algorithms. Reproduction Package: In order to better support open science, all scripts and data used in this study are available online at https://github.com/anonymous12138/biasmitigation.  © 1976-2012 IEEE.
+ID  - R036
+N1  - R036; screening: include; FairMask mitigation compared with benchmark methods
+KW  - R036
+ER  - 
+
+TY  - JOUR
+AU  - Li, T.
+AU  - Xie, X.
+AU  - Wang, J.
+AU  - Guo, Q.
+AU  - Liu, A.
+AU  - Ma, L.
+AU  - Liu, Y.
+TI  - Faire: Repairing Fairness of Neural Networks via Neuron Condition Synthesis
+PY  - 2023
+T2  - ACM Transactions on Software Engineering and Methodology
+DO  - 10.1145/3617168
+UR  - https://doi.org/10.1145/3617168
+AB  - Deep Neural Networks (DNNs) have achieved tremendous success in many applications, while it has been demonstrated that DNNs can exhibit some undesirable behaviors on concerns such as robustness, privacy, and other trustworthiness issues. Among them, fairness (i.e., non-discrimination) is one important property, especially when they are applied to some sensitive applications (e.g., finance and employment). However, DNNs easily learn spurious correlations between protected attributes (e.g., age, gender, race) and the classification task and develop discriminatory behaviors if the training data is imbalanced. Such discriminatory decisions in sensitive applications would introduce severe social impacts. To expose potential discrimination problems in DNNs before putting them in use, some testing techniques have been proposed to identify the discriminatory instances (i.e., instances that show defined discrimination1). However, how to repair DNNs.  © 2023 Copyright held by the owner/author(s).
+ID  - R038
+N1  - R038; screening: include; Fairness repair of DNNs for finance and employment tasks
+KW  - R038
+ER  - 
+
+TY  - CONF
+AU  - Nguyen, G.
+AU  - Biswas, S.
+AU  - Rajan, H.
+TI  - Fix Fairness, Don't Ruin Accuracy: Performance Aware Fairness Repair using AutoML
+PY  - 2023
+T2  - ESEC/FSE 2023 - Proceedings of the 31st ACM Joint Meeting European Software Engineering Conference and Symposium on the Foundations of Software Engineering
+DO  - 10.1145/3611643.3616257
+UR  - https://doi.org/10.1145/3611643.3616257
+AB  - Machine learning (ML) is increasingly being used in critical decision-making software, but incidents have raised questions about the fairness of ML predictions. To address this issue, new tools and methods are needed to mitigate bias in ML-based software. Previous studies have proposed bias mitigation algorithms that only work in specific situations and often result in a loss of accuracy. Our proposed solution is a novel approach that utilizes automated machine learning (AutoML) techniques to mitigate bias. Our approach includes two key innovations: a novel optimization function and a fairness-aware search space. By improving the default optimization function of AutoML and incorporating fairness objectives, we are able to mitigate bias with little to no loss of accuracy. Additionally, we propose a fairness-aware search space pruning method for AutoML to reduce computational cost and repair time. Our approach, built on the state-of-the-art Auto-Sklearn tool, is designed to reduce bias in real-world scenarios. In order to demonstrate the effectiveness of our approach, we evaluated our approach on four fairness problems and 16 different ML models, and our results show a significant improvement over the baseline and existing bias mitigation techniques. Our approach, Fair-AutoML, successfully repaired 60 out of 64 buggy cases, while existing bias mitigation techniques only repaired up to 44 out of 64 cases. © 2023 Owner/Author.
+ID  - R040
+N1  - R040; screening: include; Fair-AutoML mitigation on four fairness problems, 16 models
+KW  - R040
+ER  - 
+
+TY  - CONF
+AU  - Monjezi, V.
+AU  - Trivedi, A.
+AU  - Tan, G.
+AU  - Tizpaz-Niari, S.
+TI  - Information-Theoretic Testing and Debugging of Fairness Defects in Deep Neural Networks
+PY  - 2023
+T2  - Proceedings - International Conference on Software Engineering
+DO  - 10.1109/ICSE48619.2023.00136
+UR  - https://doi.org/10.1109/ICSE48619.2023.00136
+AB  - The deep feedforward neural networks (DNNs) are increasingly deployed in socioeconomic critical decision support software systems. DNNs are exceptionally good at finding min-imal, sufficient statistical patterns within their training data. Consequently, DNNs may learn to encode decisions-amplifying existing biases or introducing new ones-that may disadvantage protected individuals/groups and may stand to violate legal protections. While the existing search based software testing approaches have been effective in discovering fairness defects, they do not supplement these defects with debugging aids-such as severity and causal explanations-crucial to help developers triage and decide on the next course of action. Can we measure the severity of fairness defects in DNNs? Are these defects symptomatic of improper training or they merely reflect biases present in the training data? To answer such questions, we present Dice: an information-theoretic testing and debugging framework to discover and localize fairness defects in DNNs. The key goal of Dice is to assist software developers in triaging fairness defects by ordering them by their severity. Towards this goal, we quantify fairness in terms of protected information (in bits) used in decision making. A quantitative view of fairness defects not only helps in ordering these defects, our empirical evaluation shows that it improves the search efficiency due to resulting smoothness of the search space. Guided by the quan-titative fairness, we present a causal debugging framework to localize inadequately trained layers and neurons responsible for fairness defects. Our experiments over ten DNNs, developed for socially critical tasks, show that Dice efficiently characterizes the amounts of discrimination, effectively generates discriminatory instances (vis-a-vis the state-of-the-art techniques), and localizes layers/neurons with significant biases. © 2023 IEEE.
+ID  - R041
+N1  - R041; screening: include; Dice testing and debugging of DNN fairness defects
+KW  - R041
+ER  - 
+
+TY  - CONF
+AU  - Xiao, Y.
+AU  - Liu, A.
+AU  - Li, T.
+AU  - Liu, X.
+TI  - Latent Imitator: Generating Natural Individual Discriminatory Instances for Black-Box Fairness Testing
+PY  - 2023
+T2  - ISSTA 2023 - Proceedings of the 32nd ACM SIGSOFT International Symposium on Software Testing and Analysis
+DO  - 10.1145/3597926.3598099
+UR  - https://doi.org/10.1145/3597926.3598099
+AB  - Machine learning (ML) systems have achieved remarkable performance across a wide area of applications. However, they frequently exhibit unfair behaviors in sensitive application domains (e.g., employment and loan), raising severe fairness concerns. To evaluate and test fairness, engineers often generate individual discriminatory instances to expose unfair behaviors before model deployment. However, existing baselines ignore the naturalness of generation and produce instances that deviate from the real data distribution, which may fail to reveal the actual model fairness since these unnatural discriminatory instances are unlikely to appear in practice. To address the problem, this paper proposes a framework named Latent Imitator (LIMI) to generate more natural individual discriminatory instances with the help of a generative adversarial network (GAN), where we imitate the decision boundary of the target model in the semantic latent space of GAN and further samples latent instances on it. Specifically, we first derive a surrogate linear boundary to coarsely approximate the decision boundary of the target model, which reflects the nature of the original data distribution. Subsequently, to obtain more natural instances, we manipulate random latent vectors to the surrogate boundary with a one-step movement, and further conduct vector calculation to probe two potential discriminatory candidates that may be more closely located in the real decision boundary. Extensive experiments on various datasets demonstrate that our LIMI outperforms other baselines largely in effectiveness (×9.42 instances), efficiency (×8.71 speeds), and naturalness (+19.65%) on average. In addition, we empirically demonstrate that retraining on test samples generated by our approach can lead to improvements in both individual fairness (45.67% on IFr and 32.81% on IFo) and group fairness (9.86% on SPD and 28.38% on AOD). Our codes can be found on our website.  © 2023 ACM.
+ID  - R042
+N1  - R042; screening: include; settled in pilot discussion
+KW  - R042
+ER  - 
+
+TY  - JOUR
+AU  - Zhang, M.
+AU  - Sun, J.
+AU  - Wang, J.
+AU  - Sun, B.
+TI  - TestSGD: Interpretable Testing of Neural Networks against Subtle Group Discrimination
+PY  - 2023
+T2  - ACM Transactions on Software Engineering and Methodology
+DO  - 10.1145/3591869
+UR  - https://doi.org/10.1145/3591869
+AB  - Discrimination has been shown in many machine learning applications, which calls for sufficient fairness testing before their deployment in ethic-relevant domains. One widely concerning type of discrimination, testing against group discrimination, mostly hidden, is much less studied, compared with identifying individual discrimination. In this work, we propose TestSGD, an interpretable testing approach that systematically identifies and measures hidden (which we call "subtle") group discrimination of a neural network characterized by conditions over combinations of the sensitive attributes. Specifically, given a neural network, TestSGD first automatically generates an interpretable rule set that categorizes the input space into two groups. Alongside, TestSGD also provides an estimated group discrimination score based on sampling the input space to measure the degree of the identified subtle group discrimination, which is guaranteed to be accurate up to an error bound. We evaluate TestSGD on multiple neural network models trained on popular datasets including both structured data and text data. The experiment results show that TestSGD is effective and efficient in identifying and measuring such subtle group discrimination that has never been revealed before. Furthermore, we show that the testing results of TestSGD can be used to mitigate such discrimination through retraining with negligible accuracy drop. © 2023 Copyright held by the owner/author(s). Publication rights licensed to ACM.
+ID  - R044
+N1  - R044; screening: include; TestSGD group discrimination testing on structured and text data
+KW  - R044
+ER  - 
+
+TY  - JOUR
+AU  - Zheng, W.
+AU  - Lin, L.
+AU  - Wu, X.
+AU  - Chen, X.
+TI  - An Empirical Study on Correlations between Deep Neural Network Fairness and Neuron Coverage Criteria
+PY  - 2024
+T2  - IEEE Transactions on Software Engineering
+DO  - 10.1109/TSE.2023.3349001
+UR  - https://doi.org/10.1109/TSE.2023.3349001
+AB  - Recently, with the widespread use of deep neural networks (DNNs) in high-stakes decision-making systems (such as fraud detection and prison sentencing), concerns have arisen about the fairness of DNNs in terms of the potential negative impact they may have on individuals and society. Therefore, fairness testing has become an important research topic in DNN testing. At the same time, the neural network coverage criteria (such as criteria based on neuronal activation) is considered as an adequacy test for DNN white-box testing. It is implicitly assumed that improving the coverage can enhance the quality of test suites. Nevertheless, the correlation between DNN fairness (a test property) and coverage criteria (a test method) has not been adequately explored. To address this issue, we conducted a systematic empirical study on seven coverage criteria, six fairness metrics, three fairness testing techniques, and five bias mitigation methods on five DNN models and nine fairness datasets to assess the correlation between coverage criteria and DNN fairness. Our study achieved the following findings: 1) with the increase in the size of the test suite, some of the coverage and fairness metrics changed significantly, as the size of the test suite increased; 2) the statistical correlation between coverage criteria and DNN fairness is limited; and 3) after bias mitigation for improving the fairness of DNN, the change pattern in coverage criteria is different; 4) Models debiased by different bias mitigation methods have a lower correlation between coverage and fairness compared to the original models. Our findings cast doubt on the validity of coverage criteria concerning DNN fairness (i.e., increasing the coverage may even have a negative impact on the fairness of DNNs). Therefore, we warn DNN testers against blindly pursuing higher coverage of coverage criteria at the cost of test properties of DNNs (such as fairness). © 1976-2012 IEEE.
+ID  - R047
+N1  - R047; screening: include; settled in pilot discussion
+KW  - R047
+ER  - 
+
+TY  - CONF
+AU  - Zhao, Z.
+AU  - Toda, T.
+AU  - Kitamura, T.
+TI  - Approximation-guided Fairness Testing through Discriminatory Space Analysis
+PY  - 2024
+T2  - Proceedings - 2024 39th ACM/IEEE International Conference on Automated Software Engineering, ASE 2024
+DO  - 10.1145/3691620.3695481
+UR  - https://doi.org/10.1145/3691620.3695481
+AB  - As machine learning (ML) systems are increasingly used in various fields, including tasks with high social impact, concerns about their fairness are growing. To address these concerns, individual fairness testing (IFT) has been introduced to identify individual discriminatory instances (IDIs) that indicate the violation of individual fairness in a given ML classifier. In this paper, we propose a black-box testing algorithm for IFT, named Aft (short for Approximation-guided Fairness Testing). Aft constructs approximate models based on decision trees, and generates test cases by sampling paths of the decision trees. Our evaluation by experiments confirms that Aft outperforms the state-of-the-art black-box IFT algorithm ExpGA both in efficiency (by 3.42 times) and diversity of IDIs identified by algorithms (by 1.16 times). Copyright held by the owner/author(s).
+ID  - R048
+N1  - R048; screening: include; Aft black-box individual fairness testing algorithm, compared with ExpGA
+KW  - R048
+ER  - 
+
+TY  - CONF
+AU  - Du, C.
+AU  - Chen, T.
+TI  - Contexts Matter: An Empirical Study on Contextual Influence in Fairness Testing for Deep Learning Systems
+PY  - 2024
+T2  - International Symposium on Empirical Software Engineering and Measurement
+DO  - 10.1145/3674805.3686673
+UR  - https://doi.org/10.1145/3674805.3686673
+AB  - Background: Fairness testing for deep learning systems has been becoming increasingly important. However, much work assumes perfect context and conditions from the other parts: well-tuned hyperparameters for accuracy; rectified bias in data, and mitigated bias in the labeling. Yet, these are often difficult to achieve in practice due to their resource-/labour-intensive nature. Aims: In this paper, we aim to understand how varying contexts affect fairness testing outcomes. Method: We conduct an extensive empirical study, which covers 10,800 cases, to investigate how contexts can change the fairness testing result at the model level against the existing assumptions. We also study why the outcomes were observed from the lens of correlation/fitness landscape analysis. Results: Our results show that different context types and settings generally lead to a significant impact on the testing, which is mainly caused by the shifts of the fitness landscape under varying contexts. Conclusions: Our findings provide key insights for practitioners to evaluate the test generators and hint at future research directions.  © 2024 Owner/Author.
+ID  - R050
+N1  - R050; screening: include; Empirical study of context effects on fairness test generators
+KW  - R050
+ER  - 
+
+TY  - JOUR
+AU  - Zhao, Z.
+AU  - Toda, T.
+AU  - Kitamura, T.
+TI  - Diversity-aware fairness testing of machine learning classifiers through hashing-based sampling
+PY  - 2024
+T2  - Information and Software Technology
+DO  - 10.1016/j.infsof.2023.107390
+UR  - https://doi.org/10.1016/j.infsof.2023.107390
+AB  - Context: There are growing concerns about algorithmic fairness, as some machine learning (ML)-based algorithms have been found to exhibit biases against protected attributes such as gender, race, age and so on. Individual fairness requires an ML classifier to produce similar outputs for similar individuals. Verification Based Testing (VBT) is a state-of-the-art black-box testing algorithm for individual fairness that leverages constraint solving to generate test cases. Objective: Generating diverse test cases is expected to facilitate efficient detection of diverse discriminatory data instances (i. e., cases that violate individual fairness). Hashing-based sampling techniques draw a sample approximately uniformly at random from the set of solutions of given Boolean constraints. We propose VBT-X, which improves VBT with hashing-based sampling, aiming to improve its testing performance. Method: We realize hashing-based sampling for VBT. The challenge is that the off-the-shelf hashing-based sampling techniques cannot be integrated in a straightforward manner because the constraints in VBT are generally not Boolean. Moreover, we propose several enhancement techniques to make VBT-X more efficient. Results: To evaluate our method, we conduct experiments, where VBT-X is compared to VBT, SG and ExpGA (other well-known fairness testing algorithms) over a set of configurations consisting of several datasets, protected attributes, and ML classifiers. The results show that, with each configuration, VBT-X detects more discriminatory data instances with higher diversity than VBT and SG. VBT-X detects discriminatory data instances with higher diversity than ExpGA, though the number of discriminatory data instances detected by VBT-X is lesser than ExpGA. Conclusion: Our proposed method performs better than other state-of-the-art black-box fairness testing algorithms, particularly in terms of diversity. Our method can serve to efficiently identify flaws in ML classifiers with respect to individual fairness for subsequent improvements of an ML classifier. On the other hand, although our method is specific to individual fairness, it could work for testing other aspects of a software system such as security and counterfactual explanations with some technical adaptations, which remains for future work. © 2023 Elsevier B.V.
+ID  - R052
+N1  - R052; screening: include; VBT-X individual fairness testing of ML classifiers
+KW  - R052
+ER  - 
+
+TY  - CONF
+AU  - Chen, J.
+AU  - Zhang, Y.
+AU  - Zhang, L.
+AU  - Zhang, M.
+AU  - Wan, C.
+AU  - Su, T.
+AU  - Pu, G.
+TI  - FIPSER: Improving Fairness Testing of DNN by Seed Prioritization
+PY  - 2024
+T2  - Proceedings - 2024 39th ACM/IEEE International Conference on Automated Software Engineering, ASE 2024
+DO  - 10.1145/3691620.3695486
+UR  - https://doi.org/10.1145/3691620.3695486
+AB  - As a rapidly evolving AI technology, deep neural networks are becoming increasingly integrated into human society, yet raising concerns about fairness issues. Previous studies have proposed a metric called causal fairness to measure the fairness of machine learning models and proposed some search algorithms to mine individual discrimination instance pairs (IDIPs). Fairness issues can be alleviated by retraining models with corrected IDIPs. However, the number of samples that are used as seeds for these methods is often limited due to the pursuit of efficiency. In addition, the quantity of IDIPs generated on different seeds varies, so it makes sense to select appropriate samples as seeds, which has not been sufficiently considered in past studies. In this paper, we study the imbalance in IDIP quantities for various datasets and sensitive attributes, highlighting the need for selecting and ranking seed samples. Then, we proposed FIPSER, a feature importance and perturbation potential-based seed prioritization method. Our experimental results show that, on average, when applied to the current state-of-the-art method of IDIP mining, FIPSER can improve its effectiveness by 45% and efficiency by 11%. © 2024 Copyright held by the owner/author(s).
+ID  - R053
+N1  - R053; screening: include; FIPSER seed prioritisation for discrimination pair mining
+KW  - R053
+ER  - 
+
+TY  - JOUR
+AU  - Yu, Z.
+AU  - Chakraborty, J.
+AU  - Menzies, T.
+TI  - FairBalance: How to Achieve Equalized Odds with Data Pre-Processing
+PY  - 2024
+T2  - IEEE Transactions on Software Engineering
+DO  - 10.1109/TSE.2024.3431445
+UR  - https://doi.org/10.1109/TSE.2024.3431445
+AB  - This research seeks to benefit the software engineering society by providing a simple yet effective pre-processing approach to achieve equalized odds fairness in machine learning software. Fairness issues have attracted increasing attention since machine learning software is increasingly used for high-stakes and high-risk decisions. It is the responsibility of all software developers to make their software accountable by ensuring that the machine learning software do not perform differently on different sensitive demographic groups - satisfying equalized odds. Different from prior works which either optimize for an equalized odds related metric during the learning process like a black-box, or manipulate the training data following some intuition; this work studies the root cause of the violation of equalized odds and how to tackle it. We found that equalizing the class distribution in each demographic group with sample weights is a necessary condition for achieving equalized odds without modifying the normal training process. In addition, an important partial condition for equalized odds (zero average odds difference) can be guaranteed when the class distributions are weighted to be not only equal but also balanced (1:1). Based on these analyses, we proposed FairBalance, a pre-processing algorithm which balances the class distribution in each demographic group by assigning calculated weights to the training data. On eight real-world datasets, our empirical results show that, at low computational overhead, the proposed pre-processing algorithm FairBalance can significantly improve equalized odds without much, if any damage to the utility. FairBalance also outperforms existing state-of-the-art approaches in terms of equalized odds. To facilitate reuse, reproduction, and validation, we made our scripts available at https://github.com/hil-se/FairBalance. © 1976-2012 IEEE.
+ID  - R055
+N1  - R055; screening: include; FairBalance pre-processing on eight datasets
+KW  - R055
+ER  - 
+
+TY  - CONF
+AU  - Chen, Z.
+AU  - Zhang, J.M.
+AU  - Sarro, F.
+AU  - Harman, M.
+TI  - Fairness Improvement with Multiple Protected Attributes: How Far Are We?
+PY  - 2024
+T2  - Proceedings - International Conference on Software Engineering
+DO  - 10.1145/3597503.3639083
+UR  - https://doi.org/10.1145/3597503.3639083
+AB  - Existing research mostly improves the fairness of Machine Learning (ML) software regarding a single protected attribute at a time, but this is unrealistic given that many users have multiple protected attributes. This paper conducts an extensive study of fairness improvement regarding multiple protected attributes, covering 11 state-of-the-art fairness improvement methods. We analyze the effectiveness of these methods with different datasets, metrics, and ML models when considering multiple protected attributes. The results reveal that improving fairness for a single protected attribute can largely decrease fairness regarding unconsidered protected attributes. This decrease is observed in up to 88.3% of scenarios (57.5% on average). More surprisingly, we find little difference in accuracy loss when considering single and multiple protected attributes, indicating that accuracy can be maintained in the multiple-attribute paradigm. However, the effect on F1-score when handling two protected attributes is about twice that of a single attribute. This has important implications for future fairness research: reporting only accuracy as the ML performance metric, which is currently common in the literature, is inadequate.  © 2024 ACM.
+ID  - R056
+N1  - R056; screening: include; Study of 11 fairness improvement methods with multiple attributes
+KW  - R056
+ER  - 
+
+TY  - CONF
+AU  - Wang, Z.
+AU  - Zhang, M.
+AU  - Yang, J.
+AU  - Shao, B.
+AU  - Zhang, M.
+TI  - MAFT: Efficient Model-Agnostic Fairness Testing for Deep Neural Networks via Zero-Order Gradient Search
+PY  - 2024
+T2  - Proceedings - International Conference on Software Engineering
+DO  - 10.1145/3597503.3639181
+UR  - https://doi.org/10.1145/3597503.3639181
+AB  - Deep neural networks (DNNs) have shown powerful performance in various applications and are increasingly being used in decision-making systems. However, concerns about fairness in DNNs always persist. Some efficient white-box fairness testing methods about individual fairness have been proposed. Nevertheless, the devel-opment of black-box methods has stagnated, and the performance of existing methods is far behind that of white-box methods. In this paper, we propose a novel black-box individual fairness testing method called Model-Agnostic Fairness Testing (MAFT). By leveraging MAFT, practitioners can effectively identify and address discrimination in DL models, regardless of the specific algorithm or architecture employed. Our approach adopts lightweight procedures such as gradient estimation and attribute perturbation rather than nontrivial procedures like symbol execution, rendering it significantly more scalable and applicable than existing methods. We demonstrate that MAFT achieves the same effectiveness as state-of-the-art white-box methods whilst improving the applicability to large-scale networks. Compared to existing black-box approaches, our approach demonstrates distinguished performance in discovering fairness violations w.r.t effectiveness ( 14.69X) and efficiency ( 32.58X).  © 2024 ACM.
+ID  - R061
+N1  - R061; screening: include; MAFT black-box individual fairness testing for DNNs
+KW  - R061
+ER  - 
+
+TY  - JOUR
+AU  - Xiao, Ying
+AU  - Zhang, Jie M.
+AU  - Liu, Yepang
+AU  - Mousavi, Mohammad Reza
+AU  - Liu, Sicen
+AU  - Xue, Dingyuan
+TI  - MirrorFair: Fixing Fairness Bugs in Machine Learning Software via Counterfactual Predictions
+PY  - 2024
+T2  - Proc. ACM Softw. Eng.
+DO  - 10.1145/3660801
+UR  - https://doi.org/10.1145/3660801
+AB  - With the increasing utilization of Machine Learning (ML) software in critical domains such as employee hiring, college admission, and credit evaluation, ensuring fairness in the decision-making processes of underlying models has emerged as a paramount ethical concern. Nonetheless, existing methods for rectifying fairness issues can hardly strike a consistent trade-off between performance and fairness across diverse tasks and algorithms. Informed by the principles of counterfactual inference, this paper introduces MirrorFair, an innovative adaptive ensemble approach designed to mitigate fairness concerns. MirrorFair initially constructs a counterfactual dataset derived from the original data, training two distinct models—one on the original dataset and the other on the counterfactual dataset. Subsequently, MirrorFair adaptively combines these model predictions to generate fairer final decisions.We conduct an extensive evaluation of MirrorFair and compare it with 15 existing methods across a diverse range of decision-making scenarios. Our findings reveal that MirrorFair outperforms all the baselines in every measurement (i.e., fairness improvement, performance preservation, and trade-off metrics). Specifically, in 93% of cases, MirrorFair surpasses the fairness and performance trade-off baseline proposed by the benchmarking tool Fairea, whereas the state-of-the-art method achieves this in only 88% of cases. Furthermore, MirrorFair consistently demonstrates its superiority across various tasks and algorithms, ranking first in balancing model performance and fairness in 83% of scenarios. To foster replicability and future research, we have made our code, data, and results openly accessible to the research community.
+ID  - R062
+N1  - R062; screening: include; MirrorFair mitigation compared with 15 methods on decision tasks
+KW  - R062
+ER  - 
+
+TY  - CONF
+AU  - Dasu, V.A.
+AU  - Kumar, A.
+AU  - Tizpaz-Niari, S.
+AU  - Tan, G.
+TI  - NeuFair: Neural Network Fairness Repair with Dropout
+PY  - 2024
+T2  - ISSTA 2024 - Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis
+DO  - 10.1145/3650212.3680380
+UR  - https://doi.org/10.1145/3650212.3680380
+AB  - This paper investigates neuron dropout as a post-processing bias mitigation method for deep neural networks (DNNs). Neural-driven software solutions are increasingly applied in socially critical domains with significant fairness implications. While DNNs are exceptional at learning statistical patterns from data, they may encode and amplify historical biases. Existing bias mitigation algorithms often require modifying the input dataset or the learning algorithms. We posit that prevalent dropout methods may be an effective and less intrusive approach to improve fairness of pre-trained DNNs during inference. However, finding the ideal set of neurons to drop is a combinatorial problem. We propose NeuFair, a family of post-processing randomized algorithms that mitigate unfairness in pre-trained DNNs via dropouts during inference. Our randomized search is guided by an objective to minimize discrimination while maintaining the model's utility. We show that NeuFair is efficient and effective in improving fairness (up to 69%) with minimal or no model performance degradation. We provide intuitive explanations of these phenomena and carefully examine the influence of various hyperparameters of NeuFair on the results. Finally, we empirically and conceptually compare NeuFair to different state-of-the-art bias mitigators.  © 2024 Copyright is held by the owner/author(s). Publication rights licensed to ACM.
+ID  - R063
+N1  - R063; screening: include; NeuFair post-processing mitigation for DNNs in critical domains
+KW  - R063
+ER  - 
+
+TY  - JOUR
+AU  - Hort, M.
+AU  - Zhang, J.M.
+AU  - Sarro, F.
+AU  - Harman, M.
+TI  - Search-based Automatic Repair for Fairness and Accuracy in Decision-making Software
+PY  - 2024
+T2  - Empirical Software Engineering
+DO  - 10.1007/s10664-023-10419-3
+UR  - https://doi.org/10.1007/s10664-023-10419-3
+AB  - Decision-making software mainly based on Machine Learning (ML) may contain fairness issues (e.g., providing favourable treatment to certain people rather than others based on sensitive attributes such as gender or race). Various mitigation methods have been proposed to automatically repair fairness issues to achieve fairer ML software and help software engineers to create responsible software. However, existing bias mitigation methods trade accuracy for fairness (i.e., trade a reduction in accuracy for better fairness). In this paper, we present a novel search-based method for repairing ML-based decision making software to simultaneously increase both its fairness and accuracy. As far as we know, this is the first bias mitigation approach based on multi-objective search that aims to repair fairness issues without trading accuracy for binary classification methods. We apply our approach to two widely studied ML models in the software fairness literature (i.e., Logistic Regression and Decision Trees), and compare it with seven publicly available state-of-the-art bias mitigation methods by using three different fairness measurements. The results show that our approach successfully increases both accuracy and fairness for 61% of the cases studied, while the state-of-the-art always decrease accuracy when attempting to reduce bias. With our proposed approach, software engineers that previously were concerned with accuracy losses when considering fairness, are now enabled to improve the fairness of binary classification models without sacrificing accuracy. © 2024, The Author(s).
+ID  - R066
+N1  - R066; screening: include; Search-based fairness repair of LR and decision trees
+KW  - R066
+ER  - 
+
+TY  - JOUR
+AU  - Dehghani, F.
+AU  - Paiva, P.
+AU  - Malik, N.
+AU  - Lin, J.
+AU  - Bayat, S.
+AU  - Bento, M.
+TI  - Accuracy-fairness trade-off in ML for healthcare: A quantitative evaluation of bias mitigation strategies
+PY  - 2025
+T2  - Information and Software Technology
+DO  - 10.1016/j.infsof.2025.107896
+UR  - https://doi.org/10.1016/j.infsof.2025.107896
+AB  - Context: Although machine learning (ML) has significant potential to improve healthcare decision-making, embedded biases in algorithms and datasets risk exacerbating health disparities across demographic groups. To address this challenge, it is essential to rigorously evaluate bias mitigation strategies to ensure fairness and reliability across patient populations. Objective: The aim of this research is to propose a comprehensive evaluation framework that systematically assesses a wide range of bias mitigation techniques at pre-processing, in-processing, and post-processing stages, using both single- and multi-stage intervention approaches. Methods: This study evaluates bias mitigation strategies across three clinical prediction tasks: breast cancer diagnosis, stroke prediction, and Alzheimer’s disease detection. Our evaluation employs group- and individual-level fairness metrics, contextualized for specific sensitive attributes relevant to each dataset. Beyond fairness-accuracy trade-offs, we demonstrate how metric selection must align with clinical goals (e.g., parity metrics for equitable access, confusion-matrix metrics for diagnostics). Results: Our results reinforce that no single classifier or mitigation strategy is universally optimal, underscoring the value of our proposed framework for evaluating fairness and accuracy throughout the bias mitigation process. According to the results, Adversarial Debiasing improved fairness by 95% in breast cancer diagnosis without compromising accuracy. Reweighing was most effective in stroke prediction, boosting fairness by 41%, and Reject Option Classification yielded nearly 50% fairness improvement in Alzheimer’s detection. Multi-stage bias mitigation did not consistently lead to better outcomes, and in many cases, fairness gains came at the expense of accuracy. Conclusion: These findings provide practical guidance for selecting fairness-aware machine learning strategies in healthcare, aiding both model development and benchmarking across diverse clinical applications. © 2025 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY-NC-ND license. http://creativecommons.org/licenses/by-nc-nd/4.0/
+ID  - R068
+N1  - R068; screening: include; Evaluation of mitigation strategies on clinical prediction tasks
+KW  - R068
+ER  - 
+
+TY  - JOUR
+AU  - Dong, K.
+AU  - Wu, P.
+AU  - Chen, Y.
+TI  - Boosting Generalizable Fairness With Mahalanobis Distances Guided Boltzmann Exploratory Testing
+PY  - 2025
+T2  - IEEE Transactions on Software Engineering
+DO  - 10.1109/TSE.2025.3581402
+UR  - https://doi.org/10.1109/TSE.2025.3581402
+AB  - Although machine learning models have been remarkably effective for decision-making tasks such as employment, insurance, and criminal justice, it remains urgent yet challenging to ensure model predictions are reliable and socially fair. This amounts to detecting and repairing potential discriminatory defects of machine learning models extensively with authentic testing data. In this paper, we propose a novel Mahalanobis distance guided Adaptive Exploratory Fairness Testing (MAEFT) approach, which searches for individual discriminatory instances (IDIs) through deep reinforcement learning with an adaptive extension of Boltzmann exploration, and significantly reduces overestimation. MAEFT uses Mahalanobis distances to guide the search with realistic correlations between input features. Thus, through learning a more accurate state-action value approximation, MAEFT can touch a much wider valid input space, reducing sharply the number of duplicate instances visited, and identify more unique tests and IDIs calibrated for the realistic feature correlations. Compared with state-of-the-art black-box and white-box fairness testing methods, our approach generates on average 4.65%-161.66% more unique tests and identifies 154.60%-634.80% more IDIs, with a performance speed-up of 12.54%-1313.47%. Moreover, the IDIs identified by MAEFT can be well exploited to repair the original models through retraining. These IDIs lead to, on average, a 59.15% boost in model fairness, 15.94%-48.73% higher than those identified by the state-of-the-art fairness testing methods. The models retrained with MAEFT also exhibit 37.66%-46.81% stronger generalization ability than those retrained with the state-of-the-art fairness testing methods. © 1976-2012 IEEE.
+ID  - R071
+N1  - R071; screening: include; settled in pilot discussion
+KW  - R071
+ER  - 
+
+TY  - CONF
+AU  - Quan, L.
+AU  - Li, T.
+AU  - Xie, X.
+AU  - Chen, Z.
+AU  - Chen, S.
+AU  - Jiang, L.
+AU  - Li, X.
+TI  - Dissecting Global Search: A Simple Yet Effective Method to Boost Individual Discrimination Testing and Repair
+PY  - 2025
+T2  - Proceedings - International Conference on Software Engineering
+DO  - 10.1109/ICSE55347.2025.00235
+UR  - https://doi.org/10.1109/ICSE55347.2025.00235
+AB  - Deep Learning (DL) has achieved significant success in socially critical decision-making applications but often exhibits unfair behaviors, raising social concerns. Among these unfair behaviors, individual discrimination-examining inequalities between instance pairs with identical profiles differing only in sensitive attributes such as gender, race, and age-is extremely socially impactful. Existing methods have made significant and commendable efforts in testing individual discrimination before deployment. However, their efficiency and effectiveness remain limited, particularly when evaluating relatively fairer models. It remains unclear which phase of the existing testing framework (global or local) is the primary bottleneck limiting performance. Facing the above issues, we first identify that enhancing the global phase consistently improves overall testing effectiveness compared to enhancing the local phase. This motivates us to propose Genetic-Random Fairness Testing (GRFT), an effective and efficient method. In the global phase, we use a genetic algorithm to guide the search for more global discriminatory instances. In the local phase, we apply a light random search to explore the neighbors of these instances, avoiding time-consuming computations. Additionally, based on the fitness score, we also propose a straightforward yet effective repair approach. For a thorough evaluation, we conduct extensive experiments involving 6 testing methods, 5 datasets, 261 models (including 5 naively trained, 64 repaired, and 192 quantized for on-device deployment), and sixteen combinations of sensitive attributes, showing the superior performance of GRFT and our repair method.  © 2025 IEEE.
+ID  - R072
+N1  - R072; screening: include; GRFT individual discrimination testing and repair, 5 datasets
+KW  - R072
+ER  - 
+
+TY  - CONF
+AU  - Chen, Z.
+AU  - Li, X.
+AU  - Zhang, J.M.
+AU  - Sarro, F.
+AU  - Liu, Y.
+TI  - Diversity Drives Fairness: Ensemble of Higher Order Mutants for Intersectional Fairness of Machine Learning Software
+PY  - 2025
+T2  - Proceedings - International Conference on Software Engineering
+DO  - 10.1109/ICSE55347.2025.00122
+UR  - https://doi.org/10.1109/ICSE55347.2025.00122
+AB  - Intersectional fairness is a critical requirement for Machine Learning (ML) software, demanding fairness across subgroups defined by multiple protected attributes. This paper introduces FairHOME, a novel ensemble approach using higher order mutation of inputs to enhance intersectional fairness of ML software during the inference phase. Inspired by social science theories highlighting the benefits of diversity, FairHOME generates mutants representing diverse subgroups for each input instance, thus broadening the array of perspectives to foster a fairer decision-making process. Unlike conventional ensemble methods that combine predictions made by different models, FairHOME combines predictions for the original input and its mutants, all generated by the same ML model, to reach a final decision. Notably, FairHOME is even applicable to deployed ML software as it bypasses the need for training new models. We extensively evaluate FairHOME against seven state-of-the-art fairness improvement methods across 24 decision-making tasks using widely adopted metrics. FairHOME consistently outperforms existing methods across all metrics considered. On average, it enhances intersectional fairness by 47.5%, surpassing the currently best-performing method by 9.6 percentage points.  © 2025 IEEE.
+ID  - R073
+N1  - R073; screening: include; FairHOME intersectional fairness method on 24 decision tasks
+KW  - R073
+ER  - 
+
+TY  - JOUR
+AU  - De Martino, V.
+AU  - Voria, G.
+AU  - Troiano, C.
+AU  - Catolino, G.
+AU  - Palomba, F.
+TI  - Examining the impact of bias mitigation algorithms on the sustainability of ML-enabled systems: A benchmark study
+PY  - 2025
+T2  - Journal of Systems and Software
+DO  - 10.1016/j.jss.2025.112458
+UR  - https://doi.org/10.1016/j.jss.2025.112458
+AB  - Context: As machine learning (ML) systems become increasingly prevalent across various industries, concerns regarding fairness have intensified. Bias mitigation algorithms—that aim to reduce bias in ML models—serve as solutions to mitigate this issue. However, these techniques can affect more than just social sustainability. They may alter the computational overhead and energy usage of ML systems, affecting their environmental sustainability. Similarly, they can influence businesses’ economic sustainability by shaping resource allocation and consumer trust. Goal: This work aims to provide a benchmark study of the implications of applying bias mitigation algorithms on the sustainability of ML solutions. We first corroborate previous findings by examining their effect on social sustainability metrics. Additionally, we complement existing studies by offering a comprehensive analysis of how bias mitigation affects environmental and economic sustainability, aiming to highlight trade-offs for practitioners designing ML solutions. Method: We evaluate six bias mitigation algorithms by conducting 3,360 experiments across multiple configurations of four ML algorithms and datasets. From these experiments, we compute metrics for social, environmental, and economic sustainability, evaluating them using statistical analysis. Results: Our quantitative findings show that all bias mitigation algorithms affect the three sustainability dimensions differently, indicating that applying these algorithms involves complex trade-offs. Furthermore, we expand our discussion with qualitative insights that arise from our results, also providing implications for both research and practice. Conclusions: Our study emphasizes the need for a deeper investigation into the trade-offs bias mitigation algorithms introduce and how they impact various non-functional requirements of ML systems. Editor's note: Open Science material was validated by the Journal of Systems and Software Open Science Board. © 2025 The Authors
+ID  - R074
+N1  - R074; screening: include; Benchmark of six mitigation algorithms incl. social sustainability metrics
+KW  - R074
+ER  - 
+
+TY  - JOUR
+AU  - Joshi, H.C.
+AU  - Kumar, S.
+TI  - FairGenerate: Enhancing Fairness through Synthetic Data Generation and Two-Fold Biased Labels Removal
+PY  - 2025
+T2  - ACM Transactions on Software Engineering and Methodology
+DO  - 10.1145/3730579
+UR  - https://doi.org/10.1145/3730579
+AB  - We are increasingly using Machine Learning (ML) software to make autonomous decisions such as identifying credit risks, criminal sentencing, discharge of a patient, predicting heart diseases, hiring employees, and so on. However, the biased decision made by ML software against specific social groups based on protected/sensitive attributes (e.g., sex) has raised concern among Software Engineering (SE) and ML communities. ML software builds its decision logic from the training data. Consequently, if it is trained on biased data, it can make biased decisions. Previous studies have reported “biased labels” and “imbalanced data” as the root causes of biases in the training dataset. In this study, we propose FairGenerate, a pre-processing method that (a) balances the internal distribution of training datasets based on class labels and sensitive attributes by generating synthetic data samples using differential evolution and (b) identifies the biased labels through situation testing and removes them before and after synthetic data generation, hence the development of fair ML software. The experiments carried out in this study show that our proposed approach, FairGenerate, can attain markedly improved fairness (measured across various metrics) without compromising (original) the model performance over five benchmark methods. FairGenerate outperforms the fairness and performance tradeoff baseline set by the benchmarking tool Fairea in 65% of cases, compared to the state-of-the-art method, which achieves this in only 59% of cases. © 2025 Copyright held by the owner/author(s). Publication rights licensed to ACM.
+ID  - R076
+N1  - R076; screening: include; FairGenerate pre-processing compared with benchmark methods
+KW  - R076
+ER  - 
+
+TY  - CONF
+AU  - She, Y.
+AU  - Biswas, S.
+AU  - Kästner, C.
+AU  - Kang, E.
+TI  - FairSense: Long-Term Fairness Analysis of ML-Enabled Systems
+PY  - 2025
+T2  - Proceedings - International Conference on Software Engineering
+DO  - 10.1109/ICSE55347.2025.00159
+UR  - https://doi.org/10.1109/ICSE55347.2025.00159
+AB  - Algorithmic fairness of machine learning (ML) models has raised significant concern in the recent years. Many testing, verification, and bias mitigation techniques have been proposed to identify and reduce fairness issues in ML models. The existing methods are model-centric and designed to detect fairness issues under static settings. However, many ML-enabled systems operate in a dynamic environment where the predictive decisions made by the system impact the environment, which in turn affects future decision-making. Such a self-reinforcing feedback loop can cause fairness violations in the long term, even if the immediate outcomes are fair. In this paper, we propose a simulation-based framework called Fairsenseto detect and analyze long-term unfairness in ML-enabled systems. Given a fairness requirement, Fairsenseperforms Monte-Carlo simulation to enumerate evolution traces for each system configuration. Then, Fairsenseperforms sensitivity analysis on the space of possible configurations to understand the impact of design options and environmental factors on the long-term fairness of the system. We demonstrate Fairsense'spotential utility through three real-world case studies: Loan lending, opioids risk scoring, and predictive policing.  © 2025 IEEE.
+ID  - R078
+N1  - R078; screening: unsure; Simulation of long-term fairness in loan and policing systems
+KW  - R078
+ER  - 
+
+TY  - CONF
+AU  - Monjezi, V.
+AU  - Trivedi, A.
+AU  - Kreinovich, V.
+AU  - Tizpaz-Niari, S.
+TI  - Fairness Testing Through Extreme Value Theory
+PY  - 2025
+T2  - Proceedings - International Conference on Software Engineering
+DO  - 10.1109/ICSE55347.2025.00070
+UR  - https://doi.org/10.1109/ICSE55347.2025.00070
+AB  - Data-driven software is increasingly being used as a critical component of automated decision-support systems. Since this class of software learns its logic from historical data, it can encode or amplify discriminatory practices. Previous research on algorithmic fairness has focused on improving 'average-case' fairness. On the other hand, fairness at the extreme ends of the spectrum, which often signifies lasting and impactful shifts in societal attitudes, has received significantly less emphasis. Leveraging the statistics of extreme value theory (EVT), we propose a novel fairness criterion called extreme counterfactual discrimination (ECD). This criterion estimates the worst-case amounts of disadvantage in outcomes for individuals solely based on their memberships in a protected group. Utilizing tools from search-based software engineering and generative AI, we present a randomized algorithm that samples a statistically significant set of points from the tail of ML outcome distributions even if the input dataset lacks a sufficient number of relevant samples. We conducted several experiments on four ML models (deep neural networks, logistic regression, and random forests) over 10 socially relevant tasks from the literature on algorithmic fairness. First, we evaluate the generative AI methods and find that they generate sufficient samples to infer valid EVT distribution in 95% of cases. Remarkably, we found that the prevalent bias mitigators reduce the average-case discrimination but increase the worst-case discrimination significantly in 35% of cases. We also observed that even the tail-aware mitigation algorithm-MiniMax-Fairness-increased the worst-case discrimination in 30% of cases. We propose a novel ECD-based mitigator that improves fairness in the tail in 90% of cases with no degradation of the average-case discrimination. We hope that the EVT framework serves as a robust tool for evaluating fairness in both average-case and worst-case discrimination.  © 2025 IEEE.
+ID  - R080
+N1  - R080; screening: include; EVT-based worst-case fairness testing on 10 tasks
+KW  - R080
+ER  - 
+
+TY  - CONF
+AU  - Zhang, L.
+AU  - Wang, Z.
+AU  - Zhang, Y.
+AU  - Zhang, M.
+AU  - Wang, J.
+TI  - HIFI: Explaining and Mitigating Algorithmic Bias Through the Lens of Game-Theoretic Interactions
+PY  - 2025
+T2  - Proceedings - International Conference on Software Engineering
+DO  - 10.1109/ICSE55347.2025.00221
+UR  - https://doi.org/10.1109/ICSE55347.2025.00221
+AB  - Machine Learning (ML) algorithms are increasingly used in decision-making process across various social-critical domains, but they often somewhat inherit and amplify bias from their training data, leading to unfair and unethical outcomes. This issue highlights the urgent need for effective methods to detect, explain, and mitigate bias to ensure the fairness of ML systems. Previous studies are prone to analyze the root causes of algorithmic bias from a statistical perspective. However, to the best of our knowledge, none of them has discussed how sensitive information inducing the final discriminatory decision is encoded by ML models. In this work, we attempt to explain and mitigate algorithmic bias from a game-theoretic view. We mathematically decode an essential and common component of sensitive information implicitly defined by various fairness metrics with Harsanyi interactions, and on this basis, we propose an in-processing method HIFI for bias mitigation. We conduct an extensive evaluation of HIFI with 11 state-of-the-art methods, 5 real-world datasets, 4 fairness criteria, and 5 ML performance metrics, while also considering intersectional fairness for multiple protected attributes. The results show that HIFI surpasses state-of-the-art in-processing methods in terms of fairness improvement and fairness-performance trade-off, and also achieves notable effectiveness in reducing violations of individual fairness simultaneously.  © 2025 IEEE.
+ID  - R085
+N1  - R085; screening: include; HIFI in-processing mitigation, 5 datasets, 11 methods
+KW  - R085
+ER  - 
+
+TY  - CONF
+AU  - Funamoto, K.
+AU  - Kitamura, T.
+AU  - Takada, S.
+TI  - Is Diversity a Meaningful Metric in Fairness Testing?
+PY  - 2025
+T2  - International Symposium on Empirical Software Engineering and Measurement
+DO  - 10.1109/ESEM64174.2025.00040
+UR  - https://doi.org/10.1109/ESEM64174.2025.00040
+AB  - Background: Individual fairness testing aims to identify individual discriminatory instances (IDIs) to improve the fairness of machine learning classifiers through retraining. While prior studies have primarily evaluated fairness testing algorithms based on efficiency and retraining performance, emerging metrics such as the diversity of identified IDIs have recently been proposed. However, these alternative metrics have not yet been established as standard evaluation criteria. Aims: This study investigates the significance of IDI diversity as a metric for evaluating fairness testing algorithms. Specifically, we aim to validate its utility as a core evaluation metric by examining its correlation with both fairness improvement and accuracy degradation in retrained classifiers. Method: We conduct an empirical study using a newly developed framework called Redi. This framework generates multiple IDI sets with controlled variations in diversity, enabling systematic evaluation of their impact on retrained classifiers. We apply Redi to analyze the correlations between IDI diversity and retraining outcomes. The validity of the framework is further supported through auxiliary empirical analyses. Results: Our experiments confirm that IDI diversity exhibits a moderate correlation with fairness improvement, while showing only a weak correlation with accuracy degradation. Additionally, our regression analysis indicates that the actual impact of diversity on fairness improvement is substantial, whereas its impact on accuracy degradation is relatively negligible. Conclusions: These results show that higher IDI diversity substantially enhances fairness with minimal accuracy loss, suggesting that it should be adopted as a meaningful proxy metric for evaluating fairness testing algorithms, complementing the established metrics. © 2025 IEEE.
+ID  - R086
+N1  - R086; screening: include; Empirical study of IDI diversity versus retraining outcomes for classifiers
+KW  - R086
+ER  - 
+
+TY  - CONF
+AU  - Ma, J.
+AU  - Wang, J.
+AU  - Xuan, Q.
+AU  - Wang, Z.
+TI  - Provable Fairness Repair for Deep Neural Networks
+PY  - 2025
+T2  - Proceedings - 2025 40th IEEE/ACM International Conference on Automated Software Engineering, ASE 2025
+DO  - 10.1109/ASE63991.2025.00049
+UR  - https://doi.org/10.1109/ASE63991.2025.00049
+AB  - Deep neural networks (DNNs) are suffering from ethical issues such as individual discrimination. In response, extensive NN repair techniques have been developed to adjust models and mitigate such undesired behaviors. However, existing fairness repair methods are typically data-centric, which often lack provable guarantees and generalization to unseen samples. To overcome these limitations, we propose PROF, a novel fairness repair framework with provable guarantees. The key intuition of PROF is to leverage interval bound propagation (a widely used NN verification technique) to soundly capture model outputs over the whole set S(x) around a biased sample x. The derived bounds are utilized to guide fairness repair which encourages the model to produce consistent outputs on S(x). Specifically, we integrate fairness constraints and model modifications into a unified constraint-solving formulation, which can be transformed to a Mixed-Integer Linear Programming (MILP) problem solvable by off-the-shelf solvers. The solution to the MILP problem effectively induces a repaired model with guaranteed fairness over the whole set S (x). We evaluate PROF on four widely used benchmark datasets and demonstrate that it achieves provable fairness repair, with generalization of up to 95.93% on full datasets and 93.16% on the entire input space. Notably, PROF can be easily configured to support multiple sensitive attributes and more practical fairness definitions, while providing provable repair guarantees and delivering around 90% fairness improvement. Our code is available in this red repository. © 2025 IEEE.
+ID  - R088
+N1  - R088; screening: include; PROF provable fairness repair of DNNs on four benchmark datasets
+KW  - R088
+ER  - 
+
+TY  - JOUR
+AU  - Qin, Q.
+AU  - Djian, B.
+AU  - Merlo, E.
+AU  - Li, H.
+AU  - Gambs, S.
+TI  - Representation-based fairness evaluation and bias correction robustness assessment in neural networks
+PY  - 2025
+T2  - Information and Software Technology
+DO  - 10.1016/j.infsof.2025.107876
+UR  - https://doi.org/10.1016/j.infsof.2025.107876
+AB  - Context: While machine learning has achieved high predictive performance in many domains, decisions may still be biased and unfair regarding specific demographic groups characterized by sensitive attributes such as gender, age, or race. Objectives: In this paper, we introduce a novel approach to assess model fairness and bias correction robustness based on Computational Profile Distance (CPD) analysis with respect to sensitive attributes. Methods: To study model fairness, we quantify the model's representation difference using the computational profile learned from different subgroups (e.g., male and female) on the individual and group level. To analyze the robustness of bias correction outcomes, we compare the correction suggestions provided based on confidence (i.e., softmax score) and likelihood (i.e., CPD). Results: To demonstrate the potential of the proposed approach, experiments have been performed using 24 models targeting 3 datasets used in previous fairness studies. Our experiments showed that computational profile distributions can effectively address model fairness from a representation perspective. Further, the experiments indicated that confidence-based bias correction decisions can vary largely from likelihood-based ones, and we should take both suggestions into account to obtain robust outcomes. Conclusion: Demonstrated with a set of experiments, our CPD-based approaches can help users build their trust in fairness assessment and bias mitigation of AI decisions, in ethically sensitive domains such as human resources, finance, health, and more. © 2025 The Authors
+ID  - R090
+N1  - R090; screening: include; Representation-based fairness assessment, 24 models on 3 fairness datasets
+KW  - R090
+ER  - 
+
+TY  - JOUR
+AU  - Chen, Zhenpeng
+AU  - Li, Xinyue
+AU  - Zhang, Jie M.
+AU  - Sun, Weisong
+AU  - Xiao, Ying
+AU  - Li, Tianlin
+AU  - Lou, Yiling
+AU  - Liu, Yang
+TI  - Software Fairness Dilemma: Is Bias Mitigation a Zero-Sum Game?
+PY  - 2025
+T2  - Proc. ACM Softw. Eng.
+DO  - 10.1145/3729350
+UR  - https://doi.org/10.1145/3729350
+AB  - Fairness is a critical requirement for Machine Learning (ML) software, driving the development of numerous bias mitigation methods. Previous research has identified a leveling-down effect in bias mitigation for computer vision and natural language processing tasks, where fairness is achieved by lowering performance for all groups without benefiting the unprivileged group. However, it remains unclear whether this effect applies to bias mitigation for tabular data tasks, a key area in fairness research with significant real-world applications. This study evaluates eight bias mitigation methods for tabular data, including both widely used and cutting- edge approaches, across 44 tasks using five real-world datasets and four common ML models. Contrary to earlier findings, our results show that these methods operate in a zero-sum fashion, where improvements for unprivileged groups are related to reduced benefits for traditionally privileged groups. However, previous research indicates that the perception of a zero-sum trade-off might complicate the broader adoption of fairness policies. To explore alternatives, we investigate an approach that applies the state-of-the-art bias mitigation method solely to unprivileged groups, showing potential to enhance benefits of unprivileged groups without negatively affecting privileged groups or overall ML performance. Our study highlights potential pathways for achieving fairness improvements without zero-sum trade-offs, which could help advance the adoption of bias mitigation methods.
+ID  - R092
+N1  - R092; screening: include; Evaluates eight mitigation methods for tabular data, levelling down
+KW  - R092
+ER  - 
+
+TY  - JOUR
+AU  - d’Aloisio, G.
+AU  - Di Sipio, C.
+AU  - Di Marco, A.
+AU  - Di Ruscio, D.
+TI  - Towards early detection of algorithmic bias from dataset’s bias symptoms: An empirical study
+PY  - 2025
+T2  - Information and Software Technology
+DO  - 10.1016/j.infsof.2025.107905
+UR  - https://doi.org/10.1016/j.infsof.2025.107905
+AB  - Context: The rise of AI software has made fairness auditing essential, particularly where biased decisions have serious impacts. This entails identifying sensitive variables and calculating fairness metrics based on predictions from a baseline model. Since model training is computationally intensive, recent research focuses on early bias assessment to detect bias before extensive training starts. Objective: This paper presents an empirical study to evaluate how dataset statistics, named bias symptoms, can assist in the early identification of variables that may lead to bias in the system. The aim of this study is to avoid training a machine learning model before assessing – and, in case, mitigating – its bias, thus increasing the sustainability of the development process. Method: We first identify a bias symptoms dataset, employing 24 datasets from diverse application domains commonly used in fairness auditing. Through extensive empirical analysis, we investigate the ability of these bias symptoms to predict variables associated with bias under three fairness definitions. Results: Our results demonstrate that bias symptoms are effective in supporting early predictions of bias-inducing variables under specific fairness definitions. Conclusion: These findings offer valuable insights for practitioners and researchers, encouraging further exploration in developing methods for proactive bias mitigation involving bias symptoms. © 2025 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY-NC-ND license. http://creativecommons.org/licenses/by-nc-nd/4.0/
+ID  - R094
+N1  - R094; screening: include; settled in pilot discussion
+KW  - R094
+ER  - 
+
+TY  - JOUR
+AU  - Du, C.
+AU  - Chen, T.
+TI  - Causally Perturbed Fairness Testing
+PY  - 2026
+T2  - ACM Transactions on Software Engineering and Methodology
+DO  - 10.1145/3773088
+UR  - https://doi.org/10.1145/3773088
+AB  - To mitigate unfair and unethical discrimination over sensitive features (e.g., gender, age, or race), fairness testing plays an integral role in engineering systems that leverage AI models to handle tabular data. A key challenge therein is how to effectively reveal fairness bugs under an intractable sample size using perturbation. Much current work has been focusing on designing the test sample generators, ignoring the valuable knowledge about data characteristics that can help guide the perturbation and hence limiting their full potential. In this article, we seek to bridge such a gap by proposing a generic framework of causally perturbed fairness testing, dubbed CausalFT. Through causal inference, the key idea of CausalFT is to extract the most directly and causally relevant non-sensitive feature to its sensitive counterpart, which can jointly influence the prediction of the label. Such a causal relationship is then seamlessly injected into the perturbation to guide a test sample generator. Unlike existing generator-level work, CausalFT serves as a higher-level framework that can be paired with diverse base generators. Extensive experiments on 1,296 cases confirm that CausalFT can considerably improve arbitrary base generators in revealing fairness bugs over 93% of the cases with acceptable extra run-time overhead. Compared with a state-of-the-art approach that ranks the non-sensitive features solely based on correlation, CausalFT performs significantly better on 64% cases while being much more efficient. Further, CausalFT can better improve bias resilience in nearly all cases. © 2026 Copyright held by the owner/author(s).
+ID  - R097
+N1  - R097; screening: include; CausalFT fairness testing framework for tabular data
+KW  - R097
+ER  - 
+
+TY  - JOUR
+AU  - Tian, Z.
+AU  - Ma, M.
+AU  - Hort, M.
+AU  - Sarro, F.
+AU  - Zhang, H.
+AU  - Chen, J.
+TI  - Enhanced Fairness Testing via Generating Effective Initial Individual Discriminatory Instances
+PY  - 2026
+T2  - ACM Transactions on Software Engineering and Methodology
+DO  - 10.1145/3737697
+UR  - https://doi.org/10.1145/3737697
+AB  - Fairness testing aims at mitigating unintended discrimination in the decision-making process of data-driven AI systems. Individual discrimination may occur when an AI model makes different decisions for two distinct individuals who are distinguishable solely according to protected attributes, such as age and race. Such instances reveal biased AI behavior, and are called Individual Discriminatory Instances (IDIs). In this article, we propose an approach for the selection of the initial seeds to generate IDIs for fairness testing. Previous studies mainly used random initial seeds to this end. However, this phase is crucial, as these seeds are the basis of the follow-up IDI generation. We dubbed our proposed seed selection approach I&D. It generates a large number of initial IDIs exhibiting a great diversity, aiming at improving the overall performance of fairness testing. Our empirical study reveals that I&D is able to produce a larger number of IDIs with respect to four state-of-the-art IDI generation approaches, generating 1.86X more IDIs on average. When using the IDIs generated with I&D for retraining a machine learning model, the percentage of IDIs in the input space I is decreased by 24.9% on average, implying that I&D is effective for improving the model’s fairness. © 2026 Copyright held by the owner/author(s).
+ID  - R098
+N1  - R098; screening: include; I&D seed selection for IDI generation, compared with four approaches
+KW  - R098
+ER  - 
+
+TY  - JOUR
+AU  - Voria, G.
+AU  - Scala, B.
+AU  - Todisco, L.
+AU  - Venditto, C.
+AU  - Giordano, G.
+AU  - Catolino, G.
+AU  - Palomba, F.
+TI  - Fair and square? Evaluating fairness of LLM-generated synthetic datasets
+PY  - 2026
+T2  - Information and Software Technology
+DO  - 10.1016/j.infsof.2025.107980
+UR  - https://doi.org/10.1016/j.infsof.2025.107980
+AB  - Context: Machine Learning (ML) is driving advancements across various industries, including healthcare, finance, and entertainment, but it also raises significant ethical concerns, particularly regarding fairness. Biases in training data can lead to unfair outcomes, perpetuating or even amplifying existing disparities. Prior research in the Software Engineering (SE) and ML communities has developed numerous bias mitigation techniques, yet two key limitations persist: (1) most approaches intervene at later stages of development, such as after data collection or model training, rather than addressing fairness from the outset; and (2) these methods often mitigate bias without fully eliminating it, since the root issue frequently lies in the data itself. Objective: In this paper, we explore an alternative approach to mitigate unfairness: synthetic data generation, which involves creating artificial datasets that mimic the statistical properties of real-world data. We aim to assess how this approach can contribute to generating data that positively impacts the trade-off between performance and fairness by creating datasets that reduce the influence of real-world biases through synthetic feature generation. Methods: To this end, we conducted an empirical study comparing ML models trained on synthetic datasets generated by large language models to ML models trained on real-world data, evaluating performance and fairness indicators. Results: Our results demonstrate that models trained with synthetic data, particularly those generated using simpler prompts, can achieve competitive performance while enhancing fairness. Conclusion: Our work suggests that synthetic data generation may be a viable approach to addressing fairness requirements in ML systems. © 2025 The Author(s). Published by Elsevier B.V. This is an open access article under the CC BY license. http://creativecommons.org/licenses/by/4.0/
+ID  - R100
+N1  - R100; screening: include; Fairness of ML models trained on LLM-generated synthetic tabular data
+KW  - R100
+ER  - 
+
+TY  - CONF
+AU  - D'Aloisio, G.
+AU  - Hort, M.
+AU  - Moussa, R.
+AU  - Sarro, F.
+TI  - FairRF: Multi-Objective Search for Single and Intersectional Software Fairness
+PY  - 2026
+T2  - Proceedings - 2026 IEEE/ACM 48th International Conference on Software Engineering: Software Engineering in Society, ICSE-SEIS 2026
+DO  - 10.1145/3786581.3786922
+UR  - https://doi.org/10.1145/3786581.3786922
+AB  - Background: The wide adoption of AI- and ML-based systems in sensitive domains raises severe concerns about their fairness. Many methods have been proposed in the literature to enhance software fairness. However, the majority behave as a black-box, not allowing stakeholders to prioritise fairness or effectiveness (i.e., prediction correctness) based on their needs. Aims: In this paper, we introduce FairRF, a novel approach based on multi-objective evolutionary search to optimise fairness and effectiveness in classification tasks. FairRF uses a Random Forest (RF) model as a base classifier and searches for the best hyperparameter configurations and data mutation to maximise fairness and effectiveness. Eventually, it returns a set of Pareto optimal solutions, allowing the final stakeholders to choose the best one based on their needs. Method: We conduct an extensive empirical evaluation of FairRF against 26 different baselines in 11 different scenarios using five effectiveness and three fairness metrics. Additionally, we also include two variations of the fairness metrics for intersectional bias for a total of six definitions analysed. Result: Our results show that FairRF can significantly improve the fairness of base classifiers, while maintaining consistent prediction effectiveness. Additionally, FairRF provides a more consistent optimisation under all fairness definitions compared to state-of-the-art bias mitigation methods and overcomes the existing state-of-the-art approach for intersectional bias mitigation. Conclusions: FairRF is an effective approach for bias mitigation also allowing stakeholders to adapt the development of fair software systems based on their specific needs.  © 2026 Copyright held by the owner/author(s).
+ID  - R102
+N1  - R102; screening: include; settled in pilot discussion
+KW  - R102
+ER  - 
+
+TY  - JOUR
+AU  - Meinson, C.
+AU  - Hort, M.
+AU  - Sarro, F.
+TI  - FairST: A novel approach for machine learning bias repair through latent sensitive attribute translation
+PY  - 2026
+T2  - Information and Software Technology
+DO  - 10.1016/j.infsof.2025.107900
+UR  - https://doi.org/10.1016/j.infsof.2025.107900
+AB  - Context: As Machine Learning (ML) models are increasingly used in critical decision-making software, concerns have been raised about these systems perpetuating or exacerbating existing historical biases. Consequently, there has been a growing research interest in developing methods to test for fairness and repair biases in ML software, particularly for legally protected attributes like gender, age, race. Objectives: In this work, we set out to repair bias for both single and multiple protected attributes (a.k.a. intersectional fairness) of pre-trained machine learning models. Methods: We propose a novel model- and task-agnostic debiasing method, Fair Subgroup Translation (FairST), based on fair representation learning via auto-encoders. To the best of our knowledge, this is the first approach based on the principle of Fair Representation Learning devised for post-processing bias repair. Results: We empirically evaluate the effectiveness of using FairST to repair a pre-trained Neural Network model used for seven classification tasks involving both single and multiple protected attributes, and benchmark its performance with state-of-the-art fairness repair methods (i.e., Learning Fair Representations, Reweighing, FairBalance and FairMask). We also investigate if the effectiveness of FairST varies when using it to repair bias of other popular ML models (namely Logistic Regression, Support Vector Machine, Gaussian Naive Bayes, Decision Tree and Random Forest). Conclusion: The results demonstrate that FairST consistently achieves superior single and intersectional fairness with respect to all benchmarking methods for all classification tasks considered in our empirical study. This supports the potential of using FairST for ML bias repair, and opens up a rich agenda of future work including its application to repair bias arising in tasks of a different nature such as multi-class or image-based problems. © 2025 Published by Elsevier B.V.
+ID  - R103
+N1  - R103; screening: include; settled in pilot discussion
+KW  - R103
+ER  - 
+
+TY  - JOUR
+AU  - Akash, Ranit Debnath
+AU  - Kumar, Ashish
+AU  - Tan, Gang
+AU  - Tizpaz-Niari, Saeid
+TI  - Fairness Invariants: A Relational Approach to Explaining and Mitigating Fairness Bugs
+PY  - 2026
+T2  - Proc. ACM Softw. Eng.
+DO  - 10.1145/3832110
+UR  - https://doi.org/10.1145/3832110
+AB  - Data-driven software systems are increasingly deployed in high-stakes socio-economic domains, from criminal justice to financial lending. However, these systems often exhibit individual discrimination—unjustified disparities in which a program yields different outcomes for similar individuals who differ only in their protected attributes (e.g., race, gender, age). While existing research has focused on detecting and quantifying these bugs, there remains a critical lack of principled mechanisms to explain and localize individual fairness bugs. Current explanation techniques are largely designed for single-input decisions rather than for the relational nature of discrimination, which inherently involves comparing an original and a counterfactual pair.We present Remi, a framework for the automated localization, explanation, and mitigation of individual discrimination. Inspired by loop-invariant synthesis in formal methods, we treat counterfactual fairness as a relational invariant discovery problem. We introduce a bidirectional relational explanation framework that learns over paired examples (x, x′) to identify regions of the input space where fairness is violated.Unlike traditional one-way implication pairs used in invariant inference, our approach enforces bidirectional constraints: requiring identical outcomes for both original and counterfactual samples. Remi utilizes three data-alignment techniques to infer interpretable rule-based models that act as "fairness invariants." These rules serve as guardrails to selectively block or relabel unfair predictions without requiring model retraining. Our evaluation on symbolic and neural network programs demonstrates that Remi localizes ground-truth fairness bugs in over 83% of cases, significantly outperforming state-of-the-art baselines and reducing discriminatory decisions in black-box models by up to 94%.
+ID  - R105
+N1  - R105; screening: include; Remi localisation and mitigation of individual discrimination
+KW  - R105
+ER  - 
+
+TY  - CONF
+AU  - Xiao, Y.
+AU  - Wang, S.
+AU  - Liu, S.
+AU  - Xue, D.
+AU  - Zhan, X.
+AU  - Liu, Y.
+AU  - Zhang, J.
+TI  - Fairness Is Not Just Ethical: Performance Trade-Off via Data Correlation Tuning to Mitigate Bias in ML Software
+PY  - 2026
+T2  - Proceedings - 2026 IEEE/ACM 48th International Conference on Software Engineering, ICSE 2026
+DO  - 10.1145/3744916.3787794
+UR  - https://doi.org/10.1145/3744916.3787794
+AB  - Traditional software fairness research typically emphasizes ethical and social imperatives, neglecting that fairness fundamentally represents a core software quality issue arising directly from performance disparities across sensitive user groups. Recognizing fairness explicitly as a software quality dimension yields practical benefits beyond ethical considerations, notably improved predictive performance for unprivileged groups, enhanced out-of-distribution generalization, and increased geographic transferability in real-world deployments. Nevertheless, existing bias mitigation methods face a critical dilemma: while pre-processing methods offer broad applicability across model types, they generally fall short in effectiveness compared to post-processing techniques. To overcome this challenge, we propose Correlation Tuning (CoT), a novel pre-processing approach designed to mitigate bias by adjusting data correlations. Specifically, CoT introduces the Phi-coefficient, an intuitive correlation measure, to systematically quantify correlation between sensitive attributes and labels, and employs multi-objective optimization to address the proxy biases. Extensive evaluations demonstrate that CoT increases the true positive rate of unprivileged groups by an average of 17.5% and reduces three key bias metrics, including statistical parity difference (SPD), average odds difference (AOD), and equal opportunity difference (EOD), by more than 50% on average. CoT outperforms state-of-the-art methods by three and ten percentage points in single attribute and multiple attributes scenarios, respectively. We will publicly release our experimental results and source code to facilitate future research. © 2026 Copyright held by the owner/author(s).
+ID  - R106
+N1  - R106; screening: include; CoT pre-processing mitigation reducing SPD, AOD, EOD
+KW  - R106
+ER  - 
+
+TY  - JOUR
+AU  - Dou, Hui
+AU  - Fan, Songyang
+AU  - He, jiang
+AU  - Yang, Zhibo
+AU  - Shang, Rongping
+AU  - Zhang, Yiwen
+AU  - Zheng, Zibin
+TI  - LayerToFair: An Efficient Post-processing Framework for Layer-aware Fairness Repair of Deep Neural Networks
+PY  - 2026
+T2  - ACM Trans. Softw. Eng. Methodol.
+DO  - 10.1145/3850154
+UR  - https://doi.org/10.1145/3850154
+AB  - DNNs are increasingly deployed in high-stakes information systems, where fairness is a critical requirement. Existing post-processing methods can repair unfairness without retraining or accessing original data, but they often treat all layers indiscriminately, resulting in high computational cost and suboptimal effectiveness. We investigate the propagation of sensitive information across layers through the lens of Information Bottleneck (IB) theory and provide empirical evidence that sensitive information diminishes progressively with depth, revealing a Sensitive Information Bottleneck Layer in which sensitive information becomes substantially attenuated and remains suppressed downstream. Guided by these insights, we propose LayerToFair, an efficient post-processing framework for layer-aware fairness repair of DNNs. LayerToFair comprises three steps: probe-based Bottleneck Layer localization, key neuron identification, and GRPO-based neuron output scaling. We evaluated LayerToFair across multiple benchmark datasets and fully connected feedforward networks of varying depths and widths, and compared it against three representative baselines. Experimental results show that LayerToFair achieves up to 71% fairness improvement while maintaining at least 98% of the original model performance, and it outperforms the baselines by up to 29%, 63% and 62%, respectively, with the same repair time budget and comparable model performance guarantee. We have released the implementation to facilitate reproducibility and future research.
+ID  - R112
+N1  - R112; screening: include; LayerToFair post-processing repair of DNNs on benchmark datasets
+KW  - R112
+ER  - 
+
+TY  - JOUR
+AU  - Xiao, Ying
+AU  - Chen, Zhenpeng
+AU  - Liu, Yepang
+AU  - Mousavi, Mohammad Reza
+AU  - Zhang, Jie M.
+TI  - Software Fairness Analysis and Repair via Causal Model-Guided Data Mutation
+PY  - 2026
+T2  - ACM Trans. Softw. Eng. Methodol.
+DO  - 10.1145/3846174
+UR  - https://doi.org/10.1145/3846174
+AB  - Machine learning (ML) software automates various decision-making processes, significantly enhancing the efficiency of societal operations. However, the widespread adoption of ML software raises growing concerns about fairness, as such software often exhibits biases that disadvantage specific demographic groups or individuals. Since these biases typically stem from correlations between sensitive attributes and label within the training data, disrupting these correlations is a promising direction for fairness repair. Therefore, we introduce Fairabel, a novel approach that repairs fairness by mutating the training data under the guidance of causal models and multi-objective optimization. To evaluate Fairabel, we conduct an extensive empirical comparison against existing approaches across 40 decision-making scenarios. Our experimental results show that Fairabel reduces ML software bias by 50% on average across three fairness metrics, outperforming the state-of-the-art with a 9% relative improvement. Additionally, Fairabel surpasses the state-of-the-art by 1.5% on average across five performance metrics, demonstrating a superior ability to preserve software performance.
+ID  - R115
+N1  - R115; screening: include; Fairabel data-mutation repair across 40 decision-making scenarios
+KW  - R115
+ER  - 
+
+TY  - CONF
+AU  - Guo, Y.
+AU  - Zhao, W.
+AU  - Song, T.
+TI  - Towards Verifiable Fairness Testing: Auditable Coverage over Data-Supported Input Domains
+PY  - 2026
+T2  - Proceedings - 2026 Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering, ASE 2026
+DO  - 10.1145/3832783.3834430
+UR  - https://doi.org/10.1145/3832783.3834430
+AB  - Black-box models are increasingly deployed in high-stakes domains such as education, personnel hiring, and credit assessment, making systematic and auditable fairness testing particularly important. In such settings, black-box fairness testing is typically modeled as a search problem aiming to discover biases in the target model as much as possible. However, existing methods offer limited support for verifiable evaluation on a clearly stated, data-supported test domain: which reasonable regions have been tested, which have not, and whether exploration is balanced across the test domain remain unclear. This paper redefines black-box fairness testing as an auditable process on a data-supported, reasonable input domain. We first construct a reasonable region from the reference data and divide it into a finite set of local coverage units. Then, we introduce a coverage scheduler that distributes testing work among the units and explicitly records tested and untested regions, thus achieving reproducible and verifiable sufficient testing. To improve discriminative discovery capabilities without compromising the coverage foundation, we further design a structure-aware intra-unit search mechanism that combines a structure-aware discriminative field (SDF) and directional influence refinement (DIR). Experiments on multiple real-world tabular datasets show that our method enables auditable unit-level coverage accounting and achieves more balanced coverage, higher sample naturalness, and higher discrimination discovery effectiveness than representative black-box fairness testing baselines. Moreover, the discovered instances are effective for mitigating individual fairness violations through retraining. © 2026 Copyright held by the owner/author(s).
+ID  - R119
+N1  - R119; screening: include; Coverage-based black-box fairness testing on tabular datasets
+KW  - R119
+ER  - 
+
+TY  - JOUR
+AU  - Gunasekara, S.
+AU  - Saarela, M.
+TI  - Trade-offs between fairness and performance in educational AI: Analyzing post-processing bias mitigation on the OULAD
+PY  - 2026
+T2  - Information and Software Technology
+DO  - 10.1016/j.infsof.2025.107933
+UR  - https://doi.org/10.1016/j.infsof.2025.107933
+AB  - Context: AI-driven educational tools often face a trade-off between fairness and performance, particularly when addressing biases across sensitive demographic attributes. While fairness metrics have been developed to monitor and mitigate bias, optimizing all of these metrics simultaneously is mathematically infeasible, and adjustments to fairness often result in a decrease in overall system performance. Objective: This study investigates the trade-off between predictive performance and fairness in educational AI systems, focusing on gender and disability as sensitive attributes. We evaluate whether post-processing fairness interventions can mitigate group-level disparities while preserving model usability. Method: Using the Open University Learning Analytics Dataset, we trained four machine learning models to predict student outcomes. We applied the equalized odds post-processing technique to mitigate bias and assessed model performance with accuracy, F1-score, and AUC, alongside fairness metrics including statistical parity difference (SPD) and equal opportunity difference (EOD). Statistical significance of changes was tested using the Wilcoxon signed-rank test. Results: All models achieved strong baseline predictive performance, with RF performing best overall. However, systematic disparities were evident, particularly for students with disabilities, showing that high accuracy does not necessarily ensure equitable outcomes. Post-processing reduced group-level disparities substantially, with SPD and EOD values approaching zero, though accuracy and F1-scores decreased slightly but significantly. RF and ANN were more resilient to fairness adjustments. Conclusion: This study highlights the importance of fairness-aware machine learning, such as post-processing interventions, and suggests that appropriate mitigation methods should be used to ensure benefits are distributed equitably across diverse learners, without favoring any particular fairness metric. © 2025 Published by Elsevier B.V.
+ID  - R121
+N1  - R121; screening: include; Post-processing mitigation on OULAD with four classifiers, SPD and EOD
+KW  - R121
+ER  - 

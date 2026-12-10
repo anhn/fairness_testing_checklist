@@ -1,0 +1,7 @@
+fit_on,generator,flip,q
+test split,CTGAN,0.188,0.856
+test split,GaussianCopula,0.112,0.893
+test split,TVAE,0.225,0.653
+train split,CTGAN,0.212,0.852
+train split,GaussianCopula,0.175,0.888
+train split,TVAE,0.25,0.659

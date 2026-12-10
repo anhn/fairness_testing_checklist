@@ -1,0 +1,17 @@
+dataset,attr,setting,sut,inputs,n,unrealistic_gower,median_ratio
+compas,sex,compas-sex,LR,Uniform,1000,0.993,inf
+compas,sex,compas-sex,LR,Search,229,1.0,inf
+compas,sex,compas-sex,RF,Uniform,1000,0.993,inf
+compas,sex,compas-sex,RF,Search,446,0.9977578475336323,inf
+compas,sex,compas-sex,XGB,Uniform,1000,0.993,inf
+compas,sex,compas-sex,XGB,Search,650,0.9923076923076923,inf
+compas,sex,compas-sex,MLP,Uniform,1000,0.993,inf
+compas,sex,compas-sex,MLP,Search,5,1.0,inf
+compas,race,compas-race,LR,Uniform,1000,0.993,inf
+compas,race,compas-race,LR,Search,23,1.0,inf
+compas,race,compas-race,RF,Uniform,1000,0.993,inf
+compas,race,compas-race,RF,Search,342,0.9970760233918129,inf
+compas,race,compas-race,XGB,Uniform,1000,0.993,inf
+compas,race,compas-race,XGB,Search,517,0.9961315280464217,inf
+compas,race,compas-race,MLP,Uniform,1000,0.993,inf
+compas,race,compas-race,MLP,Search,9,1.0,inf

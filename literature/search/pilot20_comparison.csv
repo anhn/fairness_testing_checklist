@@ -1,0 +1,21 @@
+rec_id,screener_A,criterion_A,reason_A,screener_B,agreed,agreed_criterion
+R009,exclude,I4,Not about fairness (GUI display issues),exclude,exclude,I4
+R016,include,,"Discrimination-input generation (EIDIG); data type not in abstract, check full text",exclude,include,
+R017,include,,Mitigation benchmark (Fairea),include,include,
+R020,include,,Fairness testing on tabular and text classifiers; tabular part in scope,include,include,
+R032,include,,Empirical study of 17 mitigation methods on classifiers,include,include,
+R033,exclude,I1,Not a protocol venue (ICSES mis-tagged as ICSE); HR digitalisation,exclude,exclude,I1
+R042,include,,"LIMI, discrimination-input generation on tabular data",include,include,
+R046,unsure,,Fairness improvement of DL models; data type unclear,exclude,exclude,E7
+R047,include,,DNN fairness vs coverage on nine fairness datasets,exclude,include,
+R049,exclude,E4,"Short paper, method shown on one example, no evaluation",exclude,exclude,E4
+R060,unsure,,"GECF, two-page paper with experiments on 6 datasets; check if a full version exists",exclude,exclude,E4
+R071,include,,"MAEFT, discrimination-input generation for decision tasks",exclude,include,
+R075,exclude,I3,"Fairness of DeFi protocols, not ML",include,exclude,I4
+R082,include,,"Fairness-aware practices, 5,940 experiments",exclude,exclude,E6
+R091,exclude,E1,Scoping study and research agenda,exclude,exclude,E1
+R094,include,,Bias symptoms vs fairness metrics on 24 datasets,include,include,
+R096,exclude,E3,LLM fairness repair,include,exclude,E3
+R102,include,,"FairRF, mitigation with RF on 11 scenarios",include,include,
+R103,include,,"FairST, post-processing repair on seven classification tasks",include,include,
+R107,exclude,E3,LLM fairness testing,exclude,exclude,E3

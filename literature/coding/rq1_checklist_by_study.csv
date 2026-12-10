@@ -1,0 +1,53 @@
+rec_id,title,year,venue,i1,i2,i3,i4,i5,i6,i7,i8,n_app,n_full,n_part
+R001,Fairness testing: Testing software for discrimination,2017,FSE,P,P,R,N,R,P,N,P,8,2,6
+R002,Automated directed fairness testing,2018,ASE,P,P,P,N,R,P,N,N,8,1,5
+R007,Black box fairness testing of machine learning models,2019,FSE,N,R,P,N,R,P,NA,P,7,2,5
+R010,Fairway: A way to build fair ML software,2020,FSE,R,R,R,R,R,R,N,NA,7,6,6
+R012,White-box fairness testing through adversarial sampling,2020,ICSE,N,P,P,P,P,P,N,P,8,0,6
+R014,Bias in machine learning software: Why? how? what to do?,2021,FSE,P,R,R,R,R,R,N,NA,7,5,6
+R016,Efficient white-box fairness testing through gradient search,2021,ISSTA,N,P,R,R,R,R,N,P,8,4,6
+R017,Fairea: A model behaviour mutation approach to benchmarking bias mitigation methods,2021,FSE,R,R,P,R,R,P,N,NA,7,4,6
+R018,Adaptive fairness improvement based on causality analysis,2022,FSE,R,P,P,P,R,P,N,NA,7,2,6
+R020,Automatic Fairness Testing of Neural Classifiers Through Adversarial Sampling,2022,TSE,N,P,N,P,P,P,N,P,8,0,5
+R023,Explanation-Guided Fairness Testing through Genetic Algorithm,2022,ICSE,N,P,P,R,P,P,N,N,8,1,5
+R025,Fairness-aware Configuration of Machine Learning Libraries,2022,ICSE,R,R,R,R,R,P,N,NA,7,5,6
+R026,MAAT: a novel ensemble approach to addressing fairness and performance bugs for machine learning software,2022,FSE,P,R,R,R,R,P,N,NA,7,4,6
+R028,NeuronFair: Interpretable White-Box Fairness Testing through Biased Neuron Identification,2022,ICSE,N,R,P,R,R,P,N,P,8,3,6
+R029,RULER: discriminative and iterative adversarial training for deep neural network fairness,2022,FSE,N,R,N,P,R,P,N,P,8,2,5
+R031,Training Data Debugging for the Fairness of Machine Learning Software,2022,ICSE,P,R,R,R,R,P,P,NA,7,4,7
+R032,A Comprehensive Empirical Study of Bias Mitigation Methods for Machine Learning Classifiers,2023,TOSEM,P,R,R,R,R,P,N,NA,7,4,6
+R035,Fair Enough: Searching for Sufficient Measures of Fairness,2023,TOSEM,R,R,R,R,P,P,N,NA,7,4,6
+R036,FairMask: Better Fairness via Model-Based Rebalancing of Protected Attributes,2023,TSE,P,R,R,R,P,P,N,NA,7,3,6
+R038,Faire: Repairing Fairness of Neural Networks via Neuron Condition Synthesis,2023,TOSEM,N,P,P,R,R,P,N,N,8,2,5
+R040,"Fix Fairness, Don't Ruin Accuracy: Performance Aware Fairness Repair using AutoML",2023,FSE,P,R,P,R,R,P,N,NA,7,3,6
+R041,Information-Theoretic Testing and Debugging of Fairness Defects in Deep Neural Networks,2023,ICSE,P,P,R,R,R,P,N,P,8,3,7
+R042,Latent Imitator: Generating Natural Individual Discriminatory Instances for Black-Box Fairness Testing,2023,ISSTA,P,R,P,R,R,R,N,R,8,5,7
+R044,TestSGD: Interpretable Testing of Neural Networks against Subtle Group Discrimination,2023,TOSEM,P,P,R,R,R,P,P,P,8,3,8
+R047,An Empirical Study on Correlations between Deep Neural Network Fairness and Neuron Coverage Criteria,2024,TSE,P,P,R,R,P,P,N,N,8,2,6
+R048,Approximation-guided Fairness Testing through Discriminatory Space Analysis,2024,ASE,NA,R,N,R,R,P,N,R,7,4,5
+R050,Contexts Matter: An Empirical Study on Contextual Influence in Fairness Testing for Deep Learning Systems,2024,ESEM,N,R,R,R,R,R,NA,N,7,5,5
+R053,FIPSER: Improving Fairness Testing of DNN by Seed Prioritization,2024,ASE,N,R,P,P,P,P,N,N,8,1,5
+R055,FairBalance: How to Achieve Equalized Odds with Data Pre-Processing,2024,TSE,R,R,R,R,R,R,N,NA,7,6,6
+R056,Fairness Improvement with Multiple Protected Attributes: How Far Are We?,2024,ICSE,P,R,R,R,R,P,N,NA,7,4,6
+R061,MAFT: Efficient Model-Agnostic Fairness Testing for Deep Neural Networks via Zero-Order Gradient Search,2024,ICSE,NA,P,R,R,R,P,NA,P,6,3,6
+R062,MirrorFair: Fixing Fairness Bugs in Machine Learning Software via Counterfactual Predictions,2024,PACMSE (FSE/ISSTA),P,R,R,R,R,P,N,NA,7,4,6
+R063,NeuFair: Neural Network Fairness Repair with Dropout,2024,ISSTA,P,P,R,R,R,P,N,NA,7,3,6
+R066,Search-based Automatic Repair for Fairness and Accuracy in Decision-making Software,2024,EMSE,R,R,R,R,P,P,N,NA,7,4,6
+R071,Boosting Generalizable Fairness With Mahalanobis Distances Guided Boltzmann Exploratory Testing,2025,TSE,N,P,R,R,R,P,N,R,8,4,6
+R072,Dissecting Global Search: A Simple Yet Effective Method to Boost Individual Discrimination Testing and Repair,2025,ICSE,N,R,P,R,R,P,N,R,8,4,6
+R073,Diversity Drives Fairness: Ensemble of Higher Order Mutants for Intersectional Fairness of Machine Learning Software,2025,ICSE,P,R,R,R,R,P,N,NA,7,4,6
+R076,FairGenerate: Enhancing Fairness through Synthetic Data Generation and Two-Fold Biased Labels Removal,2025,TOSEM,P,R,R,R,R,R,N,NA,7,5,6
+R078,FairSense: Long-Term Fairness Analysis of ML-Enabled Systems,2025,ICSE,P,P,R,R,R,P,NA,NA,6,3,6
+R080,Fairness Testing Through Extreme Value Theory,2025,ICSE,R,P,R,R,R,R,N,R,8,6,7
+R085,HIFI: Explaining and Mitigating Algorithmic Bias Through the Lens of Game-Theoretic Interactions,2025,ICSE,P,R,R,R,R,P,N,NA,7,4,6
+R086,Is Diversity a Meaningful Metric in Fairness Testing?,2025,ESEM,N,R,R,R,R,P,N,N,8,4,5
+R088,Provable Fairness Repair for Deep Neural Networks,2025,ASE,N,R,P,P,R,P,N,N,8,2,5
+R092,Software Fairness Dilemma: Is Bias Mitigation a Zero-Sum Game?,2025,PACMSE (FSE/ISSTA),P,R,R,R,R,N,R,NA,7,5,6
+R097,Causally Perturbed Fairness Testing,2026,TOSEM,P,P,R,R,R,P,N,P,8,3,7
+R098,Enhanced Fairness Testing via Generating Effective Initial Individual Discriminatory Instances,2026,TOSEM,N,P,R,R,P,R,N,N,8,3,5
+R102,FairRF: Multi-Objective Search for Single and Intersectional Software Fairness,2026,ICSE,P,R,R,R,R,P,N,NA,7,4,6
+R105,Fairness Invariants: A Relational Approach to Explaining and Mitigating Fairness Bugs,2026,PACMSE (FSE/ISSTA),P,P,R,R,R,P,N,P,8,3,7
+R106,Fairness Is Not Just Ethical: Performance Trade-Off via Data Correlation Tuning to Mitigate Bias in ML Software,2026,ICSE,P,R,R,R,R,R,P,NA,7,5,7
+R112,LayerToFair: An Efficient Post-processing Framework for Layer-aware Fairness Repair of Deep Neural Networks,2026,TOSEM,P,R,R,R,R,P,N,NA,7,4,6
+R115,Software Fairness Analysis and Repair via Causal Model-Guided Data Mutation,2026,TOSEM,P,R,R,R,R,P,N,NA,7,4,6
+R119,Towards Verifiable Fairness Testing: Auditable Coverage over Data-Supported Input Domains,2026,ASE,N,R,N,N,P,R,N,R,8,3,4

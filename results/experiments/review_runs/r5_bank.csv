@@ -1,0 +1,9 @@
+dataset,attr,setting,sut,inputs,n,unrealistic_gower,median_ratio
+bank,age,bank-age,LR,Uniform,1000,0.993,5.200052299216612
+bank,age,bank-age,LR,Search,310,0.9967741935483871,5.088599275912505
+bank,age,bank-age,RF,Uniform,1000,0.993,5.200052299216612
+bank,age,bank-age,RF,Search,31,1.0,4.804745968407919
+bank,age,bank-age,XGB,Uniform,1000,0.993,5.200052299216612
+bank,age,bank-age,XGB,Search,85,1.0,4.7504182801657295
+bank,age,bank-age,MLP,Uniform,1000,0.993,5.200052299216612
+bank,age,bank-age,MLP,Search,178,0.9831460674157303,4.679995003444631

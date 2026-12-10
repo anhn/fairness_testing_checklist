@@ -1,0 +1,102 @@
+TY  - CONF
+TI  - Do the machine learning models on a crowd sourced platform exhibit bias? an empirical study on model fairness
+PY  - 2020
+T2  - Proceedings of the 28th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering
+DO  - 10.1145/3368089.3409704
+UR  - https://doi.org/10.1145/3368089.3409704
+ID  - S001
+KW  - S001
+N1  - S001; backward snowballing from R014;R017;R018;R026;R028;R031;R032;R035;R036;R044;R050;R055;R056;R066;R072;R073;R078;R092;R097;R106;R112;R115; include: tabular models, fairness metrics and mitigation (missed by search)
+ER  - 
+
+ 
+
+TY  - CONF
+TI  - Fair preprocessing: towards understanding compositional fairness of data transformers in machine learning pipeline
+PY  - 2021
+T2  - Proceedings of the 29th ACM Joint Meeting on European Software Engineering Conference and Symposium on the Foundations of Software Engineering
+DO  - 10.1145/3468264.3468536
+UR  - https://doi.org/10.1145/3468264.3468536
+ID  - S002
+KW  - S002
+N1  - S002; backward snowballing from R017;R026;R028;R032;R040;R055;R056;R063;R072;R073;R078;R092;R098;R115; include: fairness of data transformers in tabular ML pipelines (missed by search)
+ER  - 
+
+ 
+
+TY  - CONF
+TI  - FairNeuron
+PY  - 2022
+T2  - Proceedings of the 44th International Conference on Software Engineering
+DO  - 10.1145/3510003.3510087
+UR  - https://doi.org/10.1145/3510003.3510087
+ID  - S003
+KW  - S003
+N1  - S003; backward snowballing from R040;R053;R055;R063;R073;R092;R105;R112;R115; include: DNN fairness repair on tabular benchmarks (missed by search)
+ER  - 
+
+ 
+
+TY  - CONF
+TI  - Causality-Aided Trade-Off Analysis for Machine Learning Fairness
+PY  - 2023
+T2  - 2023 38th IEEE/ACM International Conference on Automated Software Engineering (ASE)
+DO  - 10.1109/ase56229.2023.00105
+UR  - https://doi.org/10.1109/ase56229.2023.00105
+ID  - S004
+KW  - S004
+N1  - S004; backward snowballing from R073;R085; include: empirical analysis of fairness trade-offs
+ER  - 
+
+ 
+
+TY  - CONF
+TI  - Fairify: Fairness Verification of Neural Networks
+PY  - 2023
+T2  - 2023 IEEE/ACM 45th International Conference on Software Engineering (ICSE)
+DO  - 10.1109/icse48619.2023.00134
+UR  - https://doi.org/10.1109/icse48619.2023.00134
+ID  - S005
+KW  - S005
+N1  - S005; backward snowballing from R040;R053;R056;R062;R073;R078;R088;R105;R106;R115; include: fairness verification of neural networks on tabular data (missed by search)
+ER  - 
+
+ 
+
+TY  - CONF
+TI  - RUNNER: Responsible UNfair NEuron Repair for Enhancing Deep Neural Network Fairness
+PY  - 2024
+T2  - Proceedings of the IEEE/ACM 46th International Conference on Software Engineering
+DO  - 10.1145/3597503.3623334
+UR  - https://doi.org/10.1145/3597503.3623334
+ID  - S006
+KW  - S006
+N1  - S006; backward snowballing from R072;R088;R112; include: DNN fairness repair
+ER  - 
+
+ 
+
+TY  - CONF
+TI  - Fairquant: Certifying and Quantifying Fairness of Deep Neural Networks
+PY  - 2025
+T2  - 2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)
+DO  - 10.1109/icse55347.2025.00016
+UR  - https://doi.org/10.1109/icse55347.2025.00016
+ID  - S007
+KW  - S007
+N1  - S007; backward snowballing from R072;R088;R105; include: certifying and quantifying DNN fairness
+ER  - 
+
+ 
+
+TY  - CONF
+TI  - Uncovering Discrimination Clusters: Quantifying and Explaining Systematic Fairness Violations
+PY  - 2025
+T2  - 2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE)
+DO  - 10.1109/ase63991.2025.00141
+UR  - https://doi.org/10.1109/ase63991.2025.00141
+ID  - S008
+KW  - S008
+N1  - S008; backward snowballing from R105; include: fairness testing, discrimination clusters
+ER  - 
+

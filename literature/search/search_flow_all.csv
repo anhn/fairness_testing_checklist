@@ -1,0 +1,12 @@
+step,records
+Scopus records,1964
+IEEE Xplore records,828
+ACM Digital Library records,320
+IEEE records also in Scopus,635
+ACM records also in Scopus or IEEE,233
+Duplicate titles within a database,9
+Merged unique records,2235
+Excluded: outside 2017-2026,32
+Excluded: document type,244
+"Excluded: retracted, erratum or editorial by title",0
+Records eligible for screening,1959

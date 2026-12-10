@@ -1,0 +1,17 @@
+dataset,attr,setting,sut,inputs,n,unrealistic_gower,median_ratio
+adult,sex,adult-sex,LR,Uniform,1000,0.992,19.07280029761188
+adult,sex,adult-sex,LR,Search,95,0.968421052631579,16.224953896766596
+adult,sex,adult-sex,RF,Uniform,1000,0.992,19.07280029761188
+adult,sex,adult-sex,RF,Search,71,0.971830985915493,16.800476869469815
+adult,sex,adult-sex,XGB,Uniform,1000,0.992,19.07280029761188
+adult,sex,adult-sex,XGB,Search,117,1.0,17.723943147280163
+adult,sex,adult-sex,MLP,Uniform,1000,0.992,19.07280029761188
+adult,sex,adult-sex,MLP,Search,153,0.9869281045751634,16.492249351350008
+adult,race,adult-race,LR,Uniform,1000,0.992,19.07280029761188
+adult,race,adult-race,LR,Search,5,1.0,17.04116784189016
+adult,race,adult-race,RF,Uniform,1000,0.992,19.07280029761188
+adult,race,adult-race,RF,Search,19,1.0,16.634327801326492
+adult,race,adult-race,XGB,Uniform,1000,0.992,19.07280029761188
+adult,race,adult-race,XGB,Search,21,1.0,18.96579520912877
+adult,race,adult-race,MLP,Uniform,1000,0.992,19.07280029761188
+adult,race,adult-race,MLP,Search,42,1.0,15.729186235073113

@@ -1,0 +1,21 @@
+rec_id,title,authors,year,venue,doi
+R009,Discovering UI Display Issues with Visual Understanding,Z. Liu,2020,ASE,
+R016,Efficient white-box fairness testing through gradient search,"Zhang, L.; Zhang, Y.; Zhang, M.",2021,ISSTA,10.1145/3460319.3464820
+R017,Fairea: A model behaviour mutation approach to benchmarking bias mitigation methods,"Hort, M.; Zhang, J.M.; Sarro, F.; Harman, M.",2021,FSE,10.1145/3468264.3468565
+R020,Automatic Fairness Testing of Neural Classifiers Through Adversarial Sampling,"Zhang, P.; Wang, J.; Sun, J.; Wang, X.; Dong, G.; Wang, X.; Dai, T.; Dong, J.S.",2022,TSE,10.1109/TSE.2021.3101478
+R032,A Comprehensive Empirical Study of Bias Mitigation Methods for Machine Learning Classifiers,"Chen, Z.; Zhang, J.M.; Sarro, F.; Harman, M.",2023,TOSEM,10.1145/3583561
+R033,Artificial Intelligence Impacts on Human Resource Digitalization Industry 4.0,"Paul Dhinakaran, D.; Bhat, V.A.; Vijayakumar, N.; Stalinpanneer Selvam, S.; Bhuvaneswari, L.; Namadevan, R.",2023,ICSE,10.1109/ICSES60034.2023.10465300
+R042,Latent Imitator: Generating Natural Individual Discriminatory Instances for Black-Box Fairness Testing,"Xiao, Y.; Liu, A.; Li, T.; Liu, X.",2023,ISSTA,10.1145/3597926.3598099
+R046,A Post-training Framework for Improving the Performance of Deep Learning Models via Model Transformation,"Jiang, J.; Yang, J.; Zhang, Y.; Wang, Z.; You, H.; Chen, J.",2024,TOSEM,10.1145/3630011
+R047,An Empirical Study on Correlations between Deep Neural Network Fairness and Neuron Coverage Criteria,"Zheng, W.; Lin, L.; Wu, X.; Chen, X.",2024,TSE,10.1109/TSE.2023.3349001
+R049,Causal Graph Fuzzing for Fair ML Software Development,"Monjezi, V.; Kumar, A.; Tan, G.; Trivedi, A.; Tizpaz-Niari, S.",2024,ICSE,10.1145/3639478.3643530
+R060,Improving Fairness in Machine Learning Software via Counterfactual Fairness Thinking,"Yin, Z.; Wang, Z.; Zhang, W.",2024,ICSE,10.1145/3639478.3643531
+R071,Boosting Generalizable Fairness With Mahalanobis Distances Guided Boltzmann Exploratory Testing,"Dong, K.; Wu, P.; Chen, Y.",2025,TSE,10.1109/TSE.2025.3581402
+R075,FairChecker: Detecting Fund-Stealing Bugs in DeFi Protocols via Fairness Validation,"Sun, Y.; Zhang, Z.; Zhang, X.",2025,ICSE,10.1109/ICSE55347.2025.00134
+R082,"Fairness on a budget, across the board: A cost-effective evaluation of fairness-aware practices across contexts, tasks, and sensitive attributes","Parziale, A.; Voria, G.; Giordano, G.; Catolino, G.; Robles, G.; Palomba, F.",2025,IST,10.1016/j.infsof.2025.107858
+R091,Software Fairness Debt: Building a Research Agenda for Addressing Bias in AI Systems,"de Souza Santos, R.; Fronchetti, F.; Freire, S.; Spinola, R.",2025,TOSEM,10.1145/3709357
+R094,Towards early detection of algorithmic bias from dataset’s bias symptoms: An empirical study,"d’Aloisio, G.; Di Sipio, C.; Di Marco, A.; Di Ruscio, D.",2025,IST,10.1016/j.infsof.2025.107905
+R096,Attention Pruning: Automated Fairness Repair of Language Models via Surrogate Simulated Annealing,"Dasu, V.A.; Rashid, Md.R.U.; Gupta, V.; Tizpaz-Niari, S.; Tan, G.",2026,ICSE,10.1145/3744916.3773115
+R102,FairRF: Multi-Objective Search for Single and Intersectional Software Fairness,"D'Aloisio, G.; Hort, M.; Moussa, R.; Sarro, F.",2026,ICSE,10.1145/3786581.3786922
+R103,FairST: A novel approach for machine learning bias repair through latent sensitive attribute translation,"Meinson, C.; Hort, M.; Sarro, F.",2026,IST,10.1016/j.infsof.2025.107900
+R107,Fairness Testing of Large Language Models in Role-Playing,"Li, Xinyue; Chen, Zhenpeng; Zhang, Jie M.; Xiao, Ying; Li, Tianlin; Sun, Weisong; Liu, Yang; Lou, Yiling; Liu, Xuanzhe",2026,PACMSE (FSE/ISSTA),10.1145/3808106

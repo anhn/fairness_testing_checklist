@@ -1,0 +1,52 @@
+code,ev,ack
+X-dataset,44,40
+X-hyper,35,12
+T9,32,27
+T4,24,14
+X-impl,14,14
+T8,12,10
+T11,9,7
+T1,7,4
+T12,7,4
+T5,6,3
+T6,6,3
+T10,5,2
+T7,2,2
+NEW:model architecture,2,2
+T2,2,0
+NEW:model-structure,1,1
+NEW:situation-testing model choice,1,1
+NEW:tool implementation,1,1
+NEW:distribution shift,1,1
+NEW:causal effect measure,1,1
+NEW:limited models,1,1
+NEW:white-box access,1,1
+NEW:explainer quality,1,1
+NEW:time budget,1,1
+NEW:choice of ml algorithms,1,1
+NEW:limited model structures,1,1
+NEW:classifier choice,1,1
+NEW:model choice,1,1
+NEW:tool-confound,1,1
+NEW:false negatives of search,1,1
+NEW:validation-test gap,1,1
+NEW:accuracy metric choice,1,1
+NEW:situation-testing model,1,1
+NEW:sim-real-world validity,1,1
+NEW:no ground truth for tail,1,1
+NEW:out-of-distribution validity,1,1
+NEW:baseline values,1,1
+NEW:retraining method,1,1
+NEW:base ift algorithm,1,1
+NEW:sut architecture coverage,1,1
+NEW:mutation strategy of baseline,1,0
+NEW:model dependence,1,0
+NEW:surrogate-model fit,1,0
+NEW:sut hyperparameters,1,0
+NEW:seed imbalance,1,0
+NEW:retraining configuration,1,0
+NEW:fairness definition relaxation,1,0
+NEW:base generator choice,1,0
+NEW:idi-finder dependence,1,0
+NEW:model robustness assumption,0,0
+NEW:causal sufficiency,0,0

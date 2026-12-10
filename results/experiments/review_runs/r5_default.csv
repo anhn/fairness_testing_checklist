@@ -1,0 +1,9 @@
+dataset,attr,setting,sut,inputs,n,unrealistic_gower,median_ratio
+default,sex,default-sex,LR,Uniform,1000,1.0,26.343598807772064
+default,sex,default-sex,LR,Search,1,1.0,24.798460515027692
+default,sex,default-sex,RF,Uniform,1000,1.0,26.343598807772064
+default,sex,default-sex,RF,Search,613,1.0,27.46363887786542
+default,sex,default-sex,XGB,Uniform,1000,1.0,26.343598807772064
+default,sex,default-sex,XGB,Search,720,1.0,24.566946972912376
+default,sex,default-sex,MLP,Uniform,1000,1.0,26.343598807772064
+default,sex,default-sex,MLP,Search,147,1.0,24.620141115734214

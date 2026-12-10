@@ -1,0 +1,17 @@
+dataset,attr,setting,sut,inputs,n,unrealistic_gower,median_ratio
+german,sex,german-sex,LR,Uniform,1000,0.921,2.4500744266843277
+german,sex,german-sex,LR,Search,164,0.8963414634146342,2.397139230316029
+german,sex,german-sex,RF,Uniform,1000,0.921,2.4500744266843277
+german,sex,german-sex,RF,Search,185,0.9621621621621622,2.4704477370755926
+german,sex,german-sex,XGB,Uniform,1000,0.921,2.4500744266843277
+german,sex,german-sex,XGB,Search,269,0.9219330855018587,2.5382867768308732
+german,sex,german-sex,MLP,Uniform,1000,0.921,2.4500744266843277
+german,sex,german-sex,MLP,Search,374,0.9010695187165776,2.342864455190013
+german,age,german-age,LR,Uniform,1000,0.921,2.4500744266843277
+german,age,german-age,LR,Search,492,0.8943089430894309,2.41223648942121
+german,age,german-age,RF,Uniform,1000,0.921,2.4500744266843277
+german,age,german-age,RF,Search,308,0.9253246753246753,2.4818818333778885
+german,age,german-age,XGB,Uniform,1000,0.921,2.4500744266843277
+german,age,german-age,XGB,Search,340,0.8705882352941177,2.461297842038037
+german,age,german-age,MLP,Uniform,1000,0.921,2.4500744266843277
+german,age,german-age,MLP,Search,394,0.9467005076142132,2.5326000838887075

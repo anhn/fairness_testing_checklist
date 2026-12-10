@@ -1,0 +1,21 @@
+item,systems,flip,lo,hi
+item1 favourable (TNRD),all,0.29,0.162,0.425
+item1 favourable (TNRD),decided,0.171,0.03,0.39
+item2 SPD,all,0.275,0.134,0.436
+item2 SPD,decided,0.129,0.011,0.444
+item2 AOD,all,0.198,0.107,0.3
+item2 AOD,decided,0.071,0.0,0.218
+item2 DI 4/5,all,0.278,0.07,0.539
+item2 DI 4/5,decided,0.143,0.0,0.467
+item2 tau .05,all,0.27,0.125,0.418
+item2 tau .05,decided,0.1,0.019,0.229
+item2 tau .20,all,0.265,0.131,0.444
+item2 tau .20,decided,0.176,0.0,0.435
+item4 seed (non-LR),all,0.1,0.041,0.153
+item4 seed (non-LR),decided,0.053,0.003,0.121
+item4 seed MLP,all,0.16,0.067,0.245
+item5 intersectional flip5,all,0.294,0.094,0.45
+item5 intersectional flip30,all,0.288,0.094,0.444
+noise bootstrap,all,0.111,0.069,0.148
+noise bootstrap,decided,0.039,0.014,0.069
+noise split-to-split,all,0.135,0.075,0.19
